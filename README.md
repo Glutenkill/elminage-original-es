@@ -21,6 +21,10 @@ Necesitas tu propia copia legal del juego (ISO de `NPEH00155`, 387 514 368 bytes
 2. Aplícalo a tu ISO original con [Floating IPS (Flips)](https://github.com/Alcaro/Flips) o cualquier parcheador BPS (también [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) en el navegador).
 3. Juega con PPSSPP.
 
+## Probado en
+- PSP original (hardware real)
+- Emulador PPSSPP
+
 ## Problemas conocidos (beta)
 - Los subtítulos del vídeo de introducción siguen en inglés.
 - Alguna ayuda suelta puede seguir en inglés (p. ej. «Select a character to check.» en la posada).
