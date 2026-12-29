@@ -1,0 +1,49 @@
+135	1	149	15	Fue	l	e2e2d2
+152	1	165	15	Nv	l	e2e2d2
+169	1	183	15	PX	l	e2e2d2
+136	20	149	35	Int	l	e2e2d2
+152	19	177	31	Raza	l	e2e2d2
+177	19	191	31	GP	l	e2e2d2
+134	40	149	55	Pie	l	e2e2d2
+152	33	177	47	Sexo	l	e2e2d2
+152	49	177	62	Edad	l	e2e2d2
+135	60	149	75	Vit	l	e2e2d2
+152	65	168	78	Ali	l	e2e2d2
+133	81	149	98	Agi	l	e2e2d2
+152	82	166	96	PV	l	e2e2d2
+132	99	149	115	Sue	l	e2e2d2
+152	98	168	112	CA	l	e2e2d2
+130	123	160	135	Estado	l	e2e2d2
+129	137	166	151	Derrotas	l	e2e2d2
+129	154	164	167	Muertes	l	e2e2d2
+129	170	170	183	Apodo	l	e2e2d2
+130	186	185	199	Elige una	l	e2e2d2
+130	200	185	213	personalidad.	l	e2e2d2
+130	216	170	229	Elige edad	l	e2e2d2
+194	185	252	198	Nombre desconocido	l	e2e2d2
+194	200	222	213	Clase	l	e2e2d2
+226	200	250	213	Tipo	l	e2e2d2
+194	216	262	230	Alcance Daño	l	e2e2d2
+129	235	190	248	Puntos de	l	e2e2d2
+129	249	190	262	habilidad	l	e2e2d2
+129	264	190	279	Comprar	l	e2e2d2
+129	280	190	296	Vender	l	e2e2d2
+127	298	194	312	Cambiar veloc.	l	e2e2d2
+127	318	194	331	Liberar magia	l	e2e2d2
+193	233	244	246	Precisión	l	e2e2d2
+193	249	253	262	Aumento ataque	l	e2e2d2
+193	264	252	277	Ajuste de CA	l	e2e2d2
+193	279	250	293	Recup. turno	l	e2e2d2
+193	298	240	312	Bajar CA	l	e2e2d2
+193	311	252	326	Recup. estado	l	e2e2d2
+194	330	232	343	Elige	l	e2e2d2
+194	343	232	357	género.	l	e2e2d2
+232	345	264	359	Result.	l	e2e2d2
+193	359	262	374	Armas básicas	l	e2e2d2
+193	375	232	390	Entreno	l	e2e2d2
+240	378	264	391	Mena	l	e2e2d2
+193	391	254	406	Tasa entreno	l	e2e2d2
+193	409	264	424	Usar almacén	l	e2e2d2
+193	425	264	440	Cant. guardada	l	e2e2d2
+194	440	245	452	Resist.	l	e2e2d2
+194	451	245	464	hechizos	l	e2e2d2

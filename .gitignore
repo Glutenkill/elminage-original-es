@@ -1,0 +1,4 @@
+*.iso
+*.ISO
+*.cso
+__pycache__/

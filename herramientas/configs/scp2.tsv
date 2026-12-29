@@ -1,0 +1,283 @@
+0	57	The large shadow vanishes.{1B0D}Something is left behind.{1B01}{1B00}	
+1	8	Fendel{1B00}	
+2	22	The switch is off.{1B01}{1B00}	
+3	21	The switch is on.{1B01}{1B00}	
+4	10	)Yes{1B00}No{1B00}	
+5	48	)A friendly enemy appeared. Fight it?{1B00}Yes{1B00}No{1B00}	
+6	45	Item acquired.{1B0D}you discovered something.{1B01}{1B00}	
+7	46	"Treasure"{1B0D}Condar's Rotten Bone acquired.{1B01}{1B00}	
+8	46	"Treasure"{1B0D}Zoa's Death Tentacle acquired.{1B01}{1B00}	
+9	41	"Treasure"{1B0D}Zephkaka's Horn acquired.{1B01}{1B00}	
+10	45	"Treasure"{1B0D}Ira's Truth Crystal acquired.{1B01}{1B00}	
+11	45	"Treasure"{1B0D}Darshe Martin's Axe acquired.{1B01}{1B00}	
+12	40	"Treasure"{1B0D}Hilda's Scales acquired.{1B01}{1B00}	
+13	41	"Treasure"{1B0D}Nopplin Pudding acquired.{1B01}{1B00}	
+14	43	"Treasure"{1B0D}Valkyrios's Sword acquired.{1B01}{1B00}	
+15	34	Let's continue. Roll the dice!{1B01}{1B00}	
+16	33	You runnin' away, weaklings?!{1B01}{1B00}	
+17	228	We'll never give up, no matter what.{1B01}It's a good system. Whoever's left{1B0D}standing at the end is the winner.{1B01}{1B04}I've got a sword with your names on it!{1B01}{1B04}Next time we meet, we'll{1B0D}be even more powerful!{1B01}We'll meet again...{1B01}{1B00}	
+18	22	The monsters left.{1B01}{1B00}	
+19	227	We...lost.{1B01}But you guys seem to be in a bit of a hurry!{1B01}Afraid of our potential, perhaps?{1B01}{1B04}Well, you should be!{1B01}In just a little bit longer,{1B0D}and your throats will be in our grasp...!{1B01}{1B04}We'll get you! Just you wait...{1B01}{1B00}	
+20	19	{1B0D}was beheaded.{1B01}{1B00}	
+21	9	Yes{1B00}No{1B00}	
+22	15	Turn it over?{1B00}	
+23	23	I see. That's fine.{1B01}{1B00}	
+24	65	Hi, you must be tired.{1B01}So how was it? Did you find anything?{1B01}{1B00}	
+25	12	I see...{1B01}{1B00}	
+26	18	Not enough GP.{1B01}{1B00}	
+27	144	{1B0E}*                                          *{1B0D}*   It opens to admit thee.                *{1B0D}*                                          *{1B0F}{1B01}{1B00}	
+28	144	{1B0E}*                                          *{1B0D}*   Thou art refused entry.                *{1B0D}*                                          *{1B0F}{1B01}{1B00}	
+29	77	This square is...{1B01}{1B04}{1B0E}This square is...{1B0F}a pit trap!{1B01}So long, suckers!!{1B01}{1B00}	
+30	145	This square is...{1B01}{1B04}{1B0E}This square is...{1B0F}go back to start!{1B01}{1B04}Of all the spaces on the board,{1B0D}you just HAD to pick this one!{1B01}Gaw haw haw!!{1B01}{1B00}	
+31	162	This square is...{1B01}{1B04}{1B0E}This square is...{1B0F}the final betrayal!{1B01}{1B04}Try rolling the dice.{1B01}If they're odd, you go to the next room!{1B01}If they're even, I KILL YOU!{1B01}{1B00}	
+32	49	Tch! You lucky bastards!{1B01}That's all, folks!!{1B01}{1B00}	
+33	25	's{1B0D}HP was recovered.{1B01}{1B00}	
+34	18	{1B0D}took damage.{1B01}{1B00}	
+35	22	{1B0D}became poisoned.{1B01}{1B00}	
+36	31	's{1B0D}HP was fully recovered.{1B01}{1B00}	
+37	24	There's no one here.{1B01}{1B00}	
+38	108	No more NPCs can join your party.{1B01}{1B04}Finish your other NPC events{1B0D}and open the summoned monster window.{1B01}{1B00}	
+39	74	You see a mountain of trash.{1B01}There's nothing here you need right now.{1B01}{1B00}	
+40	89	Your bodies are wrapped in brilliant light,{1B0D}and you are taken to you know not where.{1B01}{1B00}	
+41	12	Search it?{1B00}	
+42	11	TIMER-000{1B00}	
+43	11	TIMER-001{1B00}	
+44	11	TIMER-003{1B00}	
+45	11	Touch it?{1B00}	
+46	79	This is one of the magic reactor switches.{1B01}I'll check out which one it is.{1B01}{1B00}	
+47	27	A divine shadow appeared.{1B00}	
+48	28	No divine shadow appeared.{1B00}	
+49	26	Hide before it vanishes.{1B00}	
+50	110	You hold your breath{1B0D}and wait for the danger to pass.{1B01}{1B04}The shadow vanishes{1B0D}as suddenly as it appeared.{1B01}{1B00}	
+51	46	Whoa! You can't eat them, they're so sour!{1B01}{1B00}	
+52	34	There's no one here right now.{1B01}{1B00}	
+53	16	You slipped!{1B01}{1B00}	
+54	47	There are signs that someone has been here.{1B01}{1B00}	
+55	28	Tarkus joined the party.{1B01}{1B00}	
+56	39	Hey! You can't just leave me here!!{1B01}{1B00}	
+57	73	You quickly took your leave, an evil{1B0D}taste lingering in your mouths.{1B01}{1B00}	
+58	22	You left the area.{1B01}{1B00}	
+59	33	You drove out the Carbuncles.{1B01}{1B00}	
+60	9	Gyuu!{1B01}{1B00}	
+61	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 2 o'clock.   *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+62	10	Take it?{1B00}	
+63	39	You don't see anything of interest.{1B01}{1B00}	
+64	37	You beat the person who was here.{1B01}{1B00}	
+65	37	You drove back the strange light.{1B01}{1B00}	
+66	30	Would you like to hear more?{1B00}	
+67	71	I understand. I hope you will have{1B0D}another chance to listen to it.{1B01}{1B00}	
+68	86	Aww, it's not for me?!{1B01}Garn, I was wrong again!{1B0D}Sorry. I shouldn't have asked...{1B01}{1B00}	
+69	55	It is as though they are{1B0D}hinting at your future...{1B01}{1B00}	
+70	18	The Ogre left.{1B01}{1B00}	
+71	70	Y...you stingy...JERK!!!{1B01}You're nothin' but a greedy old MISER!!!{1B01}{1B00}	
+72	28	I see. That's too bad...{1B01}{1B00}	
+73	32	The Elf girl took her leave.{1B01}{1B00}	
+74	44	Do you want to fish through the junk pile?{1B00}	
+75	62	Right! Dig all ya like!{1B01}Dig 'till yer totally satisfied!!{1B01}{1B00}	
+76	32	Do you want to keep searching?{1B00}	
+77	65	Hey, ya ain't got 'nuff cash!{1B0D}What da hell are ya thinkin'?!{1B01}{1B00}	
+78	63	If ya ain't got cash, ya can't get da trash!{1B01}Now get lost!{1B01}{1B00}	
+79	40	Beautiful flowers are blooming here.{1B01}{1B00}	
+80	54	With a terrible premonition,{1B0D}you take your leave.{1B01}{1B00}	
+81	30	There is a Carbuncle nest.{1B01}{1B00}	
+82	232	Well, well, well! Welcome, welcome all!{1B01}This is the site of the{1B0D}Magical Party!{1B01}{1B04}Those with tickets, right this way!{1B01}{1B04}Oh, I'm sorry, but we can't allow{1B01}anyone without a ticket inside.{1B0D}Please come back once you've got one!{1B01}{1B00}	
+83	40	Come back any time! I'll be waiting!{1B01}{1B00}	
+84	46	By the way, this is our previous champion!{1B01}{1B00}	
+85	103	Eee hee hee.{1B0D}Not quite there yet!{1B01}{1B04}Underestimating Master Nambino{1B0D}leads to nothing but trouble!{1B01}{1B00}	
+86	18	Do come again!{1B01}{1B00}	
+87	270	How 'bout it? It won't earn you anything,{1B0D}but won't you help me in my search for{1B0D}the Three Royal Treasures?{1B01}{1B04}I'll try searching in the palace some more.{1B01}If you find anything in the outside world,{1B0D}I'd like to hear about it.{1B01}{1B04}Thanks, and sorry for the trouble.{1B01}{1B00}	
+88	183	Oh my gosh! Thank you so much!{1B0D}Words cannot fully express my gratitude!{1B01}Ah, that's right... I do have one thing.{1B01}{1B04}Here, let me give it to you as a thank you.{1B0D}Please, take it!{1B01}{1B00}	
+89	97	Hey, that's one of Dekku's parts!{1B01}You brought it back! You did it!{1B01}{1B04}That's the last piece!{1B01}{1B00}	
+90	80	The adventurers took the parts they'd{1B0D}gathered and repaired the Magic Doll.{1B01}{1B00}	
+91	63	These guys said yer a bad'un, too!{1B01}{1B04}What are you sayin'?!{1B01}{1B00}	
+92	51	Now then...{1B0D}Take me to the Blue Crystal Plaza!{1B01}{1B00}	
+93	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 5 o'clock.   *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+94	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 6 o'clock.   *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+95	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 4 o'clock.   *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+96	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 7 o'clock.   *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+97	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 3 o'clock.   *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+98	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 8 o'clock.   *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+99	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 9 o'clock.   *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+100	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 11 o'clock.  *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+101	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 10 o'clock.  *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+102	189	Something is written on the door.{1B01}{1B04}{1B0E}*   The Noble Door of Time                 *{1B0F}{1B01}{1B0E}*   The future will arrive at 12 o'clock.  *{1B0F}{1B01}{1B0E}*   The Door of Time...                    *{1B0F}{1B01}{1B00}	
+103	18	Draw some water?{1B00}	
+104	558	This is the Submerged Temple.{1B01}I think I see its pillars to the north.{1B0D}That's near where the entrance is.{1B01}{1B04}But the temple is, of course, underwater,{1B0D}so you won't be able to breathe in there.{1B01}You'll need the Air Seed, an alchemy item.{1B01}{1B04}Eh? What happens if you go in without it?{1B01}You'll most certainly drown.{1B01}You have maybe 30 seconds before you die.{1B01}{1B04}To tell you the truth, I just tried to{1B0D}free dive down there myself, but without{1B0D}the Air Seed, it's just not possible.{1B01}{1B04}If you plan on going down there,{1B0D}you'd better come prepared.{1B01}Got it?!{1B01}{1B00}	
+105	31	You rout the Emperor Birds.{1B01}{1B00}	
+106	122	I...am a Templar Knight...and...yet...{1B01}If I can't defend...this temple...{1B01}I offered...my soul...to...this...crest...{1B01}{1B00}	
+107	33	The knight slowly fades away.{1B01}{1B00}	
+108	84	The gates in the water are rusted firmly{1B0D}together and show no signs of budging.{1B01}{1B00}	
+109	100	We don't often get many customers here!{1B01}What's the latest news from Trangelda{1B0D}and Nova Kallis?{1B01}{1B00}	
+110	233	I'm int'rested in spells from other lands.{1B0D}I study 'em all! Spell names often differ{1B0D}dependin' on where ya go!{1B01}{1B04}So, do any spellcastin'?{1B01}Though their effects won't change, it's fun{1B0D}to add some personal flair to your spells!{1B01}{1B00}	
+111	113	I just can't trust Hotlets!!{1B01}They're good at smoothtalkin', but{1B0D}I always feel like they're up to somethin'!{1B01}{1B00}	
+112	180	Lucky for you that I ain't Valmore.{1B01}Valmore's power outshines the rest of{1B0D}us Ogres by a long shot!{1B01}{1B04}I don't think he'd hesitate to kill ya{1B0D}if you found him in a foul mood.{1B01}{1B00}	
+113	176	Orcs and Goblins occasionally{1B0D}stop by here, but they seem to{1B0D}do whatever they please.{1B01}{1B04}I hear that some of 'em went to Heim{1B0D}to check things out and settled down there.{1B01}{1B00}	
+114	33	Eh?{1B01}So what brings you here?{1B01}{1B00}	
+115	141	Something's cookin' at the Dragon's Fang?{1B01}{1B04}Masters Diares and Yawgma know about it.{1B01}But Master Valmore doesn't care{1B0D}in the slightest.{1B01}{1B00}	
+116	142	I shouldn't be sayin' this to you, but...{1B01}{1B04}Isn't it weird for Ogres to have a vineyard?{1B01}I think we shoulda{1B0D}built a coliseum instead...{1B01}{1B00}	
+117	29	What's this? New tenants?{1B01}{1B00}	
+118	63	I can't give ya nothin'.{1B01}Ya gotta ask Master Diares first.{1B01}{1B00}	
+119	85	Even though ya beat him,{1B0D}Master Diares is a fine king!{1B01}I'd follow him anywhere!{1B01}{1B00}	
+120	23	Tanks for da favor!{1B01}{1B00}	
+121	30	Give him the Hedge Trimmers?{1B00}	
+122	94	*   You can also register Ogres and        *{1B0D}*   Goblins at the Training Grounds.       *{1B01}{1B00}	
+123	45	What the-?{1B0D}I wuz expectin' ya to help...{1B01}{1B00}	
+124	40	Looks like fun!{1B0D}Let me try it next!{1B01}{1B00}	
+125	27	You've been discovered.{1B01}{1B00}	
+126	81	This is no place for the likes of you.{1B01}I won't say more. You had best leave.{1B01}{1B00}	
+127	114	Ha hah! Got cold feet?!{1B01}Well, that's to be expected from you wimps.{1B01}You're an eyesore! Get out of my sight!!{1B01}{1B00}	
+128	84	I've finally lost in a test of strength.{1B01}Maybe I should think about retiring...{1B01}{1B00}	
+129	39	Go home and don't take any detours!{1B01}{1B00}	
+130	116	Until now Ogre and Goblin relations have{1B0D}been uneasy, but we've always been together.{1B01}That isn't gonna change.{1B01}{1B00}	
+131	33	we'll help as much as we can.{1B01}{1B00}	
+132	130	To make friends with these two, you need{1B0D}at least two empty spots in your party.{1B01}Put no more than four people in your party.{1B01}{1B00}	
+133	35	Yawgma and Valmore aren't here.{1B01}{1B00}	
+134	182	I am ruler of the powers of silence.{1B01}Of the 22 Tarot, my friends are 13.{1B01}I carry out my duties in silence.{1B01}{1B04}Should the current flow strongly,{1B0D}I shall light the way for thee.{1B01}{1B00}	
+135	186	I am ruler of the powers of motion.{1B01}Of the 22 Tarot, my friends are 9.{1B01}Each moment sparkles with violent power.{1B01}{1B04}Shouldst thou purify the flames,{1B0D}I shall light the way for thee.{1B01}{1B00}	
+136	80	As you stood in front of the door,{1B0D}the ground rumbled and it began to open.{1B01}{1B00}	
+137	189	Something is written on the door.{1B01}{1B04}{1B0E}*   Eternity is the Path of Water          *{1B0F}{1B01}{1B0E}*   Transience is the Path of Fire         *{1B0F}{1B01}{1B0E}*   Thou may pass through either.          *{1B0F}{1B01}{1B00}	
+138	78	The doll fell to the ground with a clatter,{1B0D}assuming its former position.{1B01}{1B00}	
+139	47	Far to the north, the stars glitter bright.{1B01}{1B00}	
+140	31	I see. That is unfortunate.{1B01}{1B00}	
+141	408	Eee hee Don't worry! It was just a taste.{1B01}I'm not up to anything,{1B0D}so don't get mad... OK?{1B01}{1B04}Here, since you showed me such a wonderful{1B0D}time, I'll tell you something good.{1B01}{1B04}Parthenes actually has another floor.{1B0D}But to get there, you'll need{1B01}{1B04}However,{1B0D}the permission of Pegasus.{1B01}{1B04}If you search below the chandelier,{1B0D}you'll be able to hear an interesting tale.{1B01}If you feel like it, try it out.{1B01}{1B00}	
+142	241	My, my. To think that people like you{1B0D}managed to make it this far. The puzzles and{1B01}traps must have been quite difficult!{1B01}{1B04}And so I invite you to join us{1B0D}on this splendid evening{1B0D}as my special guests.{1B01}{1B04}Relax, and enjoy yourselves!{1B01}{1B00}	
+143	94	This sort of banquet is suited to{1B0D}nobles like us.{1B01}Those of humble birth had best depart!{1B01}{1B00}	
+144	171	Heya! Welcome!{1B01}I was also summoned here tonight.{1B01}{1B04}I came all this way, so I'd like{1B0D}to say hi to the Sphinx... But it's{1B01}probably tough to get an audience with her.{1B01}{1B00}	
+145	31	Pegasus appears before you.{1B01}{1B00}	
+146	87	A divine, majestic beast stands before you.{1B01}She speaks, her presence overwhelming.{1B01}{1B00}	
+147	20	Very well, pass.{1B01}{1B00}	
+148	46	The Sphinx wags her tail, looking pleased.{1B01}{1B00}	
+149	45	Just what I'd expect of those I approved.{1B01}{1B00}	
+150	107	Then it's settled. If this is what{1B0D}thou wishest, then I accept thy challenge.{1B01}However, I am...strong.{1B01}{1B00}	
+151	74	...I have not fought anyone for a long time.{1B01}But these things happen.{1B01}{1B00}	
+152	93	Correct. There is no reason for us to fight.{1B01}One need not do things that have no reason.{1B01}{1B00}	
+153	42	I see.{1B0D}May we meet again, o wise one.{1B01}{1B00}	
+154	137	So, thou shalt return from whence thou came.{1B01}Those who are wise are worthy of my favor.{1B01}Let us meet again, should the chance arise.{1B01}{1B00}	
+155	73	O ho! So thou art not worthy?{1B01}No further words are necessary. Leave.{1B01}{1B00}	
+156	28	Excellent. Let us begin.{1B01}{1B00}	
+157	43	Fool...{1B0D}Return to where thou belongst.{1B01}{1B00}	
+158	176	Fool!!{1B01}{1B04}It is absurd to rely on strength{1B0D}in Parthenes, a land governed{1B0D}by wisdom!{1B01}{1B04}With the power vested in me as guardian,{1B0D}I shall put an end to your unclean souls!{1B01}{1B00}	
+159	31	You have killed the Sphynx.{1B01}{1B00}	
+160	79	What, thou art giving up?{1B01}...How dull.{1B01}Well, thou may do as thou wishest.{1B01}{1B00}	
+161	63	I am the guardian of this place.{1B01}Get thee hence, sluggard.{1B01}{1B00}	
+162	180	Challenge the Sphinx?{1B00}Answer the questions.{1B00}Force your way through.{1B00}Give up.{1B00}{1B00}What is thy business today?{1B00}I want to go through.{1B00}Answer the questions.{1B00}Challenge!{1B00}Nothing.{1B00}	
+163	45	The Sphinx wags her tail in satisfaction.{1B01}{1B00}	
+164	48	The Sphinx looks down at you with cold eyes.{1B01}{1B00}	
+165	48	You have brought the Rollfan as an offering.{1B01}{1B00}	
+166	24	There is a pedestal.{1B01}{1B00}	
+167	20	Offer the Rollfan?{1B00}	
+168	20	Rollfan offered.{1B01}{1B00}	
+169	30	Capello joined your party.{1B01}{1B00}	
+170	92	Oh, what a shame.{1B01}I understand. I'll look for someone else.{1B01}Well, I'll see you around!{1B01}{1B00}	
+171	25	There's nothing here.{1B01}{1B00}	
+172	47	It appears that someone's been living here.{1B01}{1B00}	
+173	86	What?! You won't take it...?{1B01}So, ya got no use for me or my souvenir...{1B01}I see...{1B01}{1B00}	
+174	108	Such satisfaction...{1B01}{1B04}Yer the first person who's{1B0D}taken this much...{1B01}Now I can die a happy old man...{1B01}{1B00}	
+175	25	...Jus' lookin', huh?{1B01}{1B00}	
+176	34	...Then I can't sell it to ya.{1B01}{1B00}	
+177	35	You can't carry any more items.{1B01}{1B00}	
+178	33	...You ain't got enough cash.{1B01}{1B00}	
+179	26	Return the Sacred Flame?{1B00}	
+180	26	Sacred Flame returned.{1B01}{1B00}	
+181	27	You routed the Phoenix.{1B01}{1B00}	
+182	135	Inside the tower, the barrier stretches{1B0D}to every corner of the earth. Thanks to you,{1B0D}the Dragon Fang's barrier has been restored.{1B01}{1B00}	
+183	98	You wonder what this room is for.{1B01}All that's here is a table and{1B0D}what looks like a notebook.{1B01}{1B00}	
+184	354	So you found the journal in here.{1B01}{1B04}Hmm...{1B01}I thought something was a little strange.{1B0D}This section's currently upside-down!{1B01}{1B04}In order to put it back to normal and{1B0D}enter the control room, we'll have{1B0D}to start up the magic reactor.{1B01}{1B04}According to the journal, the switches{1B0D}for the reactor are in two different places.{1B01}Why don't we look for one?{1B01}{1B00}	
+185	100	I don't know. When I came to after the{1B01}incident released magic into the area,{1B0D}I was like this!{1B01}{1B00}	
+186	59	Maristelle, now Jessabella,{1B0D}sits in satisfied silence.{1B01}{1B00}	
+187	203	Welcome to Belnaf's Marriage Counseling!{1B0D}We provide support for forbidden love{1B0D}between all adventurers and monsters!{1B01}{1B04}If you give us three offerings, we'll{1B0D}give you a fantastic wedding ceremony!{1B01}{1B00}	
+188	98	Oh dear!{1B0D}I couldn't find any companion monsters.{1B0D}You can't get married until you summon one.{1B01}{1B00}	
+189	61	NOOOO! We can't perform the wedding{1B0D}without an offering!{1B01}{1B00}	
+190	61	Select three items.{1B0D}(Items you've given will disappear.){1B01}{1B00}	
+191	32	Well then, I'll see you later!{1B01}	
+192	77	NOOOO!{1B0D}I-I understand. There's nothing to do{1B01}but call off the ceremony.{1B01}{1B00}	
+193	76	Now that you are married to the monster,{1B0D}you can summon it at any time!{1B01}{1B00}	
+194	28	You see a strange altar.{1B01}{1B00}	
+195	47	What are you, a coward?!{1B01}I misjudged you!!{1B01}{1B00}	
+196	125	Only...{1B0D}that Dragon Centaur...{1B0D}I wonder who he was.{1B01}{1B04}...Now that the danger is gone,{1B01}I can go investigate it myself.{1B01}{1B00}	
+197	62	Take care, my lovely followers!{1B01}I am eternally grateful!!{1B01}{1B00}	
+198	68	You have to somehow locate and destroy{1B0D}Hadaar's terrible power!{1B01}{1B00}	
+199	36	Fill the Blood Grails in Hadaar.{1B01}{1B00}	
+200	63	Defeat the Ancient Knight's Ghost{1B0D}that appears in Nivenah!{1B01}{1B00}	
+201	66	Fetch the Holy Water of Time{1B0D}that gushes forth beneath Sheba.{1B01}{1B00}	
+202	23	Go! Go, and fight!!{1B01}{1B00}	
+203	40	Give the Stuffed Water Kitty to Zorah?{1B00}	
+204	83	Huh...? But why show it to me...?{1B01}It's enough to...stop...{1B0D}my heart... GASP-!{1B01}{1B00}	
+205	38	Would you like to hear them as well?{1B00}	
+206	35	Well then, excuse me... *Ahem!*{1B01}{1B00}	
+207	643	Well, those who belong to the Demon World...{1B01}They are the antithesis of the Gods.{1B01}{1B04}The truth is...{1B0D}no documents remain that tell us{1B0D}where they went or what they were doing.{1B01}{1B04}As for the monsters, {1B0D}we were all born in the same world,{1B0D}but they come from the Demon World, so...{1B01}{1B04}Well, rumor has it that perhaps some of them{1B0D}have a place within the Gods' plans.{1B01}{1B04}That is about as far as{1B0D}the extent of our imagination can take us.{1B01}{1B04}And yet...{1B0D}we live in the protection of the Gods' love.{1B0D}That is an unshakeable reality.{1B01}{1B04}Well...{1B0D}That is all that I have to say.{1B01}{1B04}I am glad to have deepened{1B0D}your understanding of the Gods.{1B01}{1B00}	
+208	35	You offered a prayer to Rosela.{1B01}{1B00}	
+209	103	In return...{1B01}Here, let me give you this good luck charm{1B0D}so your trip will be a very pleasant one.{1B01}{1B00}	
+210	70	Huh?{1B01}Have we met somewhere before?{1B01}Well, I don't know. Ah ha ha!{1B01}{1B00}	
+211	81	I've been waiting to meet you again.{1B01}Let me give you this to remember me by.{1B01}{1B00}	
+212	54	{1B0E}{1B0D}*   Rare Item drop rate increased.         *{1B0F}{1B01}{1B00}	
+213	54	{1B0E}{1B0D}*   Rare Item drop rate greatly increased. *{1B0F}{1B01}{1B00}	
+214	32	Please drive away these Ogres!{1B00}	
+215	410	So, you you want to buy a hint?{1B0D}Or do you want to try solving it yourself?{1B01}{1B04}Oh, what's this?{1B0D}Are you the type of completionist who wants{1B0D}to solve all the riddles yourself?{1B01}{1B04}Ha ha, that's rich!{1B0D}Hoo hoo hoo.{1B01}{1B04}Ok, tell ya what.{1B0D}I don't hate a guy who tries very hard{1B0D}to solve things on his own.{1B01}{1B04}Keep at it, nameless adventurer!{1B01}I'll be here, so you can always stop by{1B0D}if you really need help!{1B01}{1B00}	
+216	46	There's nothing I don't know!{1B0D}Come again!{1B01}{1B00}	
+217	61	Ohhhhh!{1B0D}But I'm really lonely!{1B01}And now I'm depressed...{1B01}{1B00}	
+218	51	Henceforth,{1B0D}you're my bestest friends!{1B0D}Yahoo.{1B01}{1B00}	
+219	80	Ohhh! What're we gonna do?{1B01}I'm so worried!{1B01}I'm really super-duper worried!{1B01}{1B00}	
+220	76	Oh ho ho! So you don't need my help?{1B01}Come again once you feel inclined!{1B01}{1B00}	
+221	56	I hope my knowledge will be useful on your{1B0D}journey.{1B01}{1B00}	
+222	111	My word! What's wrong with you people?{1B0D}You don't have enough money with you!{1B01}Bad luck! Stop by again, ok?{1B01}{1B00}	
+223	7	Well?{1B00}	
+224	162	Mysterious Tombstone acquired.{1B01}{1B04}You take a good look at the tombstone{1B0D}and discover it's an altar to Ashtare.{1B01}{1B04}You offer a prayer at the altar of Ashtare.{1B01}{1B00}	
+225	146	Oh dear.{1B0D}Dear me, dear me. I was afraid of this...{1B01}Fellas, you don't have enough GP!{1B01}{1B04}Sorry,{1B0D}but I can't part with it for less than that.{1B01}{1B00}	
+226	92	I see...{1B0D}Well, I guess that's that. I understand.{1B01}I'll just have to find someone else.{1B01}{1B00}	
+227	78	Ah, that's them! Thank you for your hard{1B01}work! Well, here is your reward!{1B01}{1B00}	
+228	99	Really?! Oh thank you, Mr. Customer!!{1B01}You are SO nice!{1B0D}I love nice guys! Love 'em, love 'em!!{1B01}{1B00}	
+229	70	Aww, I want an Ankh of Wisdom...{1B01}Why won't someone bring me one!!{1B01}{1B00}	
+230	99	Could you find even more Ankhs of Wisdom?{1B01}I wanna get REAL smart{1B0D}so I can surprise all of ya!{1B01}{1B00}	
+231	70	{1B0E}*   The Meow Meow Mutt       *{1B0D}*   can now buy 0GP Items.   *{1B0F}{1B01}{1B00}	
+232	14	But why-?!{1B01}{1B00}	
+233	63	Huh? Who're you?{1B01}If you don't need anything, please leave.{1B01}{1B00}	
+234	73	So you'll take my word for it!{1B01}...You Fairies{1B0D}really are like that.{1B01}{1B00}	
+235	55	Eh, nothing!{1B01}...You Fairies{1B0D}really are like that.{1B01}{1B00}	
+236	32	What, you're not? Fine then.{1B01}{1B00}	
+237	60	By the way,{1B0D}whaddya think of the winner from last time?{1B01}{1B00}	
+238	74	That's not good at all.{1B01}Master Rambino{1B0D}has been rendered speechless.{1B01}{1B00}	
+239	643	Ahh, you're here!{1B01}Thing is, I've got something you'd like.{1B01}...Well no, it's my thanks to you.{1B01}{1B04}If that Dekku Doll wanders around on her own{1B0D}again, there's no telling what she'll do.{1B0D}There's something I'd like to ask.{1B01}{1B04}Thing is, I asked you to come back{1B0D}so I could give you this.{1B01}It's called the Giorune.{1B01}{1B04}This can automatically repair Dekku's body{1B0D}if she goes berserk or gets damaged.{1B01}{1B04}I think I'll leave it to you guys{1B0D}to figure out how to use this rune.{1B01}{1B04}In that case,{1B0D}I'd like Dekku to live freely by your side.{1B01}Unfortunately, I'm a petty-minded man.{1B01}{1B04}Show her the world for me.{1B01}Even if she poorly made... Please.{1B01}{1B00}	
+240	56	Oh, come on-!{1B0D}I didn't think I'd need permission...{1B01}{1B00}	
+241	10	Great!{1B01}{1B00}	
+242	151	How should I put this, when I look at that{1B0D}flame, I seriously feel{1B0D}it can't be used for research.{1B01}{1B04}Just leave it. I'll look at it for awhile...{1B01}{1B00}	
+243	69	I see...{1B0D}I shouldn't have asked you so casually.{1B01}I understand. {1B01}{1B00}	
+244	175	Yeah...{1B01}It finished quite nicely.{1B01}{1B04}The armor I make protects Elves{1B0D}when they go on journeys...{1B01}{1B04}Of course, I can sell it to you as well.{1B0D}You're welcome to buy some.{1B01}{1B00}	
+245	57	Ah ha ha hah!{1B01}At last I have it! The Ring of Change!{1B01}{1B00}	
+246	115	Here, drink some o' this medicine, honey.{1B01}Well? You feelin' better?{1B01}...I see. Take it easy an' get some rest.{1B01}{1B00}	
+247	96	*Cough*{1B01}I thought you'd say that! You cretins jest{1B0D}like t' laugh at other people's misery!{1B01}{1B00}	
+248	48	{1B0D}{1B0E}*   You handed over Mad Dog Morgan   *{1B0F}{1B01}{1B00}	
+249	87	Did you obtain the ring of the goddess Naru,{1B01}who watches over us from beyond time?{1B01}{1B00}	
+250	91	Hm? Don't tell me that's the Ring of Space?!{1B01}You acquired it at last!{1B0D}Excellent work!{1B01}{1B00}	
+251	71	Is that the Ring of Destruction?{1B0D}I'm glad you found it! Excellent!{1B01}{1B00}	
+252	98	Is that the Ring of Change?{1B01}Although I mobilized the army,{1B0D}all word of it escaped our grasp.{1B01}{1B00}	
+253	79	Oh-ho! That's definitely{1B01}the Ring of Creation!{1B0D}I never doubted you would!{1B01}{1B00}	
+254	70	Well, there's still enough time.{1B0D}Search for them at your leisure.{1B01}{1B00}	
+255	110	Were there any interesting stories?{1B01}It seems I'm dying of boredom.{1B01}...I don't have the luxury. Ah ha ha!{1B01}{1B00}	
+256	196	Sorry, they're a handy Alchemical Item{1B0D}that will display the terrain around you,{1B0D}but it seems we're fresh out.{1B01}{1B04}But we do have the raw materials left over.{1B0D}How about you make one instead?{1B01}{1B00}	
+257	340	Ah, you're back. I've been waiting!{1B0D}Show me the Jewel Ring.{1B01}{1B04}Hmm... No doubt about it.{1B01}I heard about your abilities from Volpa.{1B01}But you didn't seem all that talented.{1B01}{1B04}Perhaps I can rely on you to do this.{1B01}{1B04}This incident began on the Dragon's Fang.{1B01}Since you're adventurers, you've probably{1B0D}heard of the Dragon's Fang before.{1B01}{1B00}	
+258	450	On the top floor of the Dragon's Fang,{1B01}a barrier protects this world from darkness.{1B01}{1B04}It is said the barrier was created{1B0D}by the Gods using the Six Rings.{1B01}{1B04}Those Six Rings are:{1B01}Ildorah's Ring of Life,{1B01}Ashtare's Ring of Change,{1B01}{1B04}Rosela's Ring of Destruction,{1B01}Void's Ring of Space,{1B01}Naru's Ring of Time,{1B01}{1B04}and the final one,{1B0D}Dehain's Ring of Existence.{1B01}{1B04}So long as no man ever touches them,{1B0D}this barrier will continue to be preserved.{1B01}{1B00}	
+259	442	However, five sorceresses with the powers of{1B0D}darkness have appeared out of nowhere,{1B0D}intent on destroying the barrier.{1B01}{1B04}And that's not all. The Dark Sorceresses{1B0D}didn't just erase the barrier, they even{1B0D}tried to destroy the Rings of the Gods.{1B01}{1B04}However, their plans did not{1B0D}turn out as they expected.{1B01}{1B04}The Ring of Existence rejected the powers of{1B0D}the Dark Sorceresses, and the other rings{1B0D}hid themselves somewhere in the world. {1B01}{1B00}	
+260	29	So, can I have it?{1B00}Yes{1B00}No{1B00}	
+261	86	{1B0E}*   You can now select the Face Icon *{1B0D}*          of your choice.           *{1B0F}{1B01}{1B00}	
+262	90	What?! You won't give it to me?!{1B01}Did you just come here to show off?{1B01}Well, bite me!!{1B01}{1B00}	
+263	34	Perform the Ceremony of Rebirth?{1B00}	
+264	43	Going to perform the Ceremony of Rebirth?{1B00}	
+265	10	Pay her?{1B00}	
+266	61	This ritual has not{1B0D}brought light to everyone's journey.{1B01}{1B00}	
+267	79	Uhh......{1B01}it is difficult to tell you this,{1B0D}but your offering is lacking.{1B01}{1B00}	
+268	115	Oh. I see. That's good.{1B01}I wasn't feeling much in the mood for it.{1B01}{1B04}In the hopes that Ildorah blesses us all.{1B01}{1B00}	
+269	48	Well then, the ritual cannot be performed...{1B01}{1B00}	
+270	13	acquired!{1B01}{1B00}	
+271	66	That's a good child.{1B01}Well now... Should I let you fools live?{1B01}{1B00}	
+272	68	Well, that's a disappointment.{1B01}Now you've forced me to do THIS!{1B01}{1B00}	
+273	41	The woman vanishes into the darkness.{1B01}{1B00}	
+274	46	The young girl vanishes into the darkness.{1B01}{1B00}	
+275	73	Thank you!{1B01}And now, I'm gonna take your lives, too!{1B01}...Blockheads!!{1B01}{1B00}	
+276	45	Wha...?{1B01}Hand it over right now, doofus!!{1B01}{1B00}	
+277	38	Mokare vanished into the darkness.{1B01}{1B00}	
+278	40	Sephrina vanished into the darkness.{1B01}{1B00}	
+279	96	?{1B00}Yes{1B00}No{1B00}Ring of Creation{1B00}Ring of Change{1B00}Ring of Destruction{1B00}Ring of Space{1B00}Ring of Time{1B00}	
+280	23	heard your prayers.{1B01}{1B00}	
+281	48	You offered a prayer to Ildorah the Creator.{1B01}{1B00}	
+282	93	So, you're going.{1B0D}I won't stop you. Safe travels.{1B0D}You've shared with me so many things.{1B01}{1B00}	

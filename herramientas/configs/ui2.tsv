@@ -1,0 +1,268 @@
+T	4a8480	0	342	0	20	15	20
+T	4a8480	0	305	260	20	12	20
+T	4e8c80	0	460	0	20	13	20
+467c80	17	0	Taberna Marcia	16	11
+B	467c80	121	3	225	16	Taberna Marcia	l
+B	467c80	243	3	339	16	Taberna Marcia	l
+467c80	37	0	Posada Meermark	16	11
+B	467c80	121	23	225	36	Posada Meermark	l
+B	467c80	243	23	339	36	Posada Meermark	l
+467c80	57	0	Tienda Orlando	16	11
+B	467c80	121	43	225	56	Tienda Orlando	l
+B	467c80	243	43	339	56	Tienda Orlando	l
+467c80	77	0	Templo Ildorah	16	11
+B	467c80	121	63	225	76	Templo Ildorah	l
+B	467c80	243	63	339	76	Templo Ildorah	l
+467c80	97	0	Castillo Trangelda	16	11
+B	467c80	121	83	225	96	Castillo Trangelda	l
+B	467c80	243	83	339	96	Castillo Trangelda	l
+467c80	117	0	Campo Entren.	16	11
+B	467c80	121	103	225	116	Campo Entren.	l
+B	467c80	243	103	339	116	Campo Entren.	l
+467c80	137	0	Invitar	16	11
+B	467c80	121	123	225	136	Invitar	l
+B	467c80	243	123	339	136	Invitar	l
+467c80	157	0	En espera	16	11
+B	467c80	121	143	225	156	En espera	l
+B	467c80	243	143	339	156	En espera	l
+467c80	177	0	Alojarse	16	11
+B	467c80	121	163	225	176	Alojarse	l
+B	467c80	243	163	339	176	Alojarse	l
+467c80	197	0	Alojar grupo	16	11
+B	467c80	121	183	225	196	Alojar grupo	l
+B	467c80	243	183	339	196	Alojar grupo	l
+467c80	217	0	Almacén Alquimia	16	11
+B	467c80	121	203	225	216	Almacén Alquimia	l
+B	467c80	243	203	339	216	Almacén Alquimia	l
+467c80	237	0	Forja	16	11
+B	467c80	121	223	225	236	Forja	l
+B	467c80	243	223	339	236	Forja	l
+467c80	257	0	Alquimia	16	11
+B	467c80	121	243	225	256	Alquimia	l
+B	467c80	243	243	339	256	Alquimia	l
+467c80	277	0	Resolución	16	11
+B	467c80	121	263	225	276	Resolución	l
+B	467c80	243	263	339	276	Resolución	l
+467c80	297	0	Guardar	16	11
+B	467c80	121	283	225	296	Guardar	l
+B	467c80	243	283	339	296	Guardar	l
+467c80	317	0	Retirar	16	11
+B	467c80	121	303	225	316	Retirar	l
+B	467c80	243	303	339	316	Retirar	l
+467c80	337	0	Comprar	16	11
+B	467c80	121	323	225	336	Comprar	l
+B	467c80	243	323	339	336	Comprar	l
+467c80	357	0	Identificar	16	11
+B	467c80	121	343	225	356	Identificar	l
+B	467c80	243	343	339	356	Identificar	l
+467c80	377	0	Vender	16	11
+B	467c80	121	363	225	376	Vender	l
+B	467c80	243	363	339	376	Vender	l
+467c80	397	0	Reparar/Desmald.	16	11
+B	467c80	121	383	225	396	Reparar/Desmald.	l
+B	467c80	243	383	339	396	Reparar/Desmald.	l
+467c80	417	0	Curar y recuperar	16	11
+B	467c80	121	403	225	416	Curar y recuperar	l
+B	467c80	243	403	339	416	Curar y recuperar	l
+467c80	437	0	Curar	16	11
+B	467c80	121	423	225	436	Curar	l
+B	467c80	243	423	339	436	Curar	l
+467c80	457	0	Recoger	16	11
+B	467c80	121	443	225	456	Recoger	l
+B	467c80	243	443	339	456	Recoger	l
+B	4a8480	13	4	110	17	Donar	l
+B	4a8480	127	4	224	17	Donar	l	a8c4d6
+B	4a8480	241	4	338	17	Donar	l	b4b4b4
+B	4a8480	13	24	110	37	Rezar	l
+B	4a8480	127	24	224	37	Rezar	l	a8c4d6
+B	4a8480	241	24	338	37	Rezar	l	b4b4b4
+B	4a8480	13	44	110	57	Descansar	l
+B	4a8480	127	44	224	57	Descansar	l	a8c4d6
+B	4a8480	241	44	338	57	Descansar	l	b4b4b4
+B	4a8480	13	64	110	77	Recuperar	l
+B	4a8480	127	64	224	77	Recuperar	l	a8c4d6
+B	4a8480	241	64	338	77	Recuperar	l	b4b4b4
+B	4a8480	13	84	110	97	Ceremonia	l
+B	4a8480	127	84	224	97	Ceremonia	l	a8c4d6
+B	4a8480	241	84	338	97	Ceremonia	l	b4b4b4
+B	4a8480	13	104	110	117	Audiencia	l
+B	4a8480	127	104	224	117	Audiencia	l	a8c4d6
+B	4a8480	241	104	338	117	Audiencia	l	b4b4b4
+B	4a8480	13	124	110	137	Bestiario	l
+B	4a8480	127	124	224	137	Bestiario	l	a8c4d6
+B	4a8480	241	124	338	137	Bestiario	l	b4b4b4
+B	4a8480	13	144	110	157	Objetos 1	l
+B	4a8480	127	144	224	157	Objetos 1	l	a8c4d6
+B	4a8480	241	144	338	157	Objetos 1	l	b4b4b4
+B	4a8480	13	164	110	177	Objetos 2	l
+B	4a8480	127	164	224	177	Objetos 2	l	a8c4d6
+B	4a8480	241	164	338	177	Objetos 2	l	b4b4b4
+B	4a8480	13	184	110	197	Personajes	l
+B	4a8480	127	184	224	197	Personajes	l	a8c4d6
+B	4a8480	241	184	338	197	Personajes	l	b4b4b4
+B	4a8480	13	204	110	217	Registrar	l
+B	4a8480	127	204	224	217	Registrar	l	a8c4d6
+B	4a8480	241	204	338	217	Registrar	l	b4b4b4
+B	4a8480	13	224	110	237	Registro	l
+B	4a8480	127	224	224	237	Registro	l	a8c4d6
+B	4a8480	241	224	338	237	Registro	l	b4b4b4
+B	4a8480	13	244	110	257	Borrar miembro	l
+B	4a8480	127	244	224	257	Borrar miembro	l	a8c4d6
+B	4a8480	241	244	338	257	Borrar miembro	l	b4b4b4
+B	4a8480	13	264	110	277	Cambiar nombre	l
+B	4a8480	127	264	224	277	Cambiar nombre	l	a8c4d6
+B	4a8480	241	264	338	277	Cambiar nombre	l	b4b4b4
+B	4a8480	13	284	110	297	Cambiar clase	l
+B	4a8480	127	284	224	297	Cambiar clase	l	a8c4d6
+B	4a8480	241	284	338	297	Cambiar clase	l	b4b4b4
+B	4a8480	12	304	94	317	Personaje	l
+B	4a8480	104	304	190	317	Personaje	l
+B	4a8480	204	304	286	317	Personaje	l
+B	4a8480	12	324	94	337	Identificar	l
+B	4a8480	104	324	190	337	Identificar	l
+B	4a8480	204	324	286	337	Identificar	l
+B	4a8480	12	344	94	357	Orden grupo	l
+B	4a8480	104	344	190	357	Orden grupo	l
+B	4a8480	204	344	286	357	Orden grupo	l
+B	4a8480	12	364	94	377	Brújula	l
+B	4a8480	104	364	190	377	Brújula	l
+B	4a8480	204	364	286	377	Brújula	l
+B	4a8480	12	384	94	397	Tesoro	l
+B	4a8480	104	384	190	397	Tesoro	l
+B	4a8480	204	384	286	397	Tesoro	l
+B	4a8480	12	404	94	417	Buscar amigos	l
+B	4a8480	104	404	190	417	Buscar amigos	l
+B	4a8480	204	404	286	417	Buscar amigos	l
+B	4a8480	12	424	94	437	Atrás	l
+B	4a8480	104	424	190	437	Atrás	l
+B	4a8480	204	424	286	437	Atrás	l
+B	4a8480	12	444	94	457	Diario aventura	l
+B	4a8480	104	444	190	457	Diario aventura	l
+B	4a8480	204	444	286	457	Diario aventura	l
+B	4a8480	12	464	94	477	Descanso	l
+B	4a8480	104	464	190	477	Descanso	l
+B	4a8480	204	464	286	477	Descanso	l
+B	4a8480	12	484	94	497	Opciones	l
+B	4a8480	104	484	190	497	Opciones	l
+B	4a8480	204	484	286	497	Opciones	l
+B	4e8c80	8	3	66	17	Atacar	l	ffffff
+B	4e8c80	85	3	143	17	Atacar	l	5fd8e8
+B	4e8c80	161	3	219	17	Atacar	l	5fd8e8
+B	4e8c80	8	23	66	37	Magia	l	ffffff
+B	4e8c80	85	23	143	37	Magia	l	5fd8e8
+B	4e8c80	161	23	219	37	Magia	l	5fd8e8
+B	4e8c80	8	43	66	57	Habil.	l	ffffff
+B	4e8c80	85	43	143	57	Habil.	l	5fd8e8
+B	4e8c80	161	43	219	57	Habil.	l	5fd8e8
+B	4e8c80	8	63	66	77	Objeto	l	ffffff
+B	4e8c80	85	63	143	77	Objeto	l	5fd8e8
+B	4e8c80	161	63	219	77	Objeto	l	5fd8e8
+B	4e8c80	8	83	66	97	Equipo	l	ffffff
+B	4e8c80	85	83	143	97	Equipo	l	5fd8e8
+B	4e8c80	161	83	219	97	Equipo	l	5fd8e8
+B	4e8c80	8	103	66	117	Defender	l	ffffff
+B	4e8c80	85	103	143	117	Defender	l	5fd8e8
+B	4e8c80	161	103	219	117	Defender	l	5fd8e8
+B	4e8c80	8	123	66	137	Huir	l	ffffff
+B	4e8c80	85	123	143	137	Huir	l	5fd8e8
+B	4e8c80	161	123	219	137	Huir	l	5fd8e8
+B	4e8c80	8	143	66	157	Disipar	l	ffffff
+B	4e8c80	85	143	143	157	Disipar	l	5fd8e8
+B	4e8c80	161	143	219	157	Disipar	l	5fd8e8
+B	4e8c80	8	163	66	177	Ocultar	l	ffffff
+B	4e8c80	85	163	143	177	Ocultar	l	5fd8e8
+B	4e8c80	161	163	219	177	Ocultar	l	5fd8e8
+B	4e8c80	8	183	66	197	Robar	l	ffffff
+B	4e8c80	85	183	143	197	Robar	l	5fd8e8
+B	4e8c80	161	183	219	197	Robar	l	5fd8e8
+B	4e8c80	8	203	66	217	Quitar	l	ffffff
+B	4e8c80	85	203	143	217	Quitar	l	5fd8e8
+B	4e8c80	161	203	219	217	Quitar	l	5fd8e8
+B	4e8c80	8	223	66	237	Rápido	l	ffffff
+B	4e8c80	85	223	143	237	Rápido	l	5fd8e8
+B	4e8c80	161	223	219	237	Rápido	l	5fd8e8
+B	4e8c80	8	243	66	257	Aliento	l	ffffff
+B	4e8c80	85	243	143	257	Aliento	l	5fd8e8
+B	4e8c80	161	243	219	257	Aliento	l	5fd8e8
+B	4e8c80	236	3	294	17	Sorpresa	l	ffffff
+B	4e8c80	313	3	371	17	Sorpresa	l	5fd8e8
+B	4e8c80	389	3	447	17	Sorpresa	l	5fd8e8
+B	4e8c80	236	23	294	37	Tarot	l	ffffff
+B	4e8c80	313	23	371	37	Tarot	l	5fd8e8
+B	4e8c80	389	23	447	37	Tarot	l	5fd8e8
+B	4e8c80	236	43	294	57	Barrera	l	ffffff
+B	4e8c80	313	43	371	57	Barrera	l	5fd8e8
+B	4e8c80	389	43	447	57	Barrera	l	5fd8e8
+B	4e8c80	12	259	93	275	Examinar	l	ffffff	L
+B	4e8c80	106	259	189	275	Examinar	l	a8c4d6	L
+B	4e8c80	202	259	285	275	Examinar	l	b4b4b4	L
+B	4e8c80	12	279	93	295	Quitar trampa	l	ffffff	L
+B	4e8c80	106	279	189	295	Quitar trampa	l	a8c4d6	L
+B	4e8c80	202	279	285	295	Quitar trampa	l	b4b4b4	L
+B	4e8c80	12	299	93	315	Hechizo Buscar	l	ffffff	L
+B	4e8c80	106	299	189	315	Hechizo Buscar	l	a8c4d6	L
+B	4e8c80	202	299	285	315	Hechizo Buscar	l	b4b4b4	L
+B	4e8c80	12	319	93	335	Hechizo Abrir	l	ffffff	L
+B	4e8c80	106	319	189	335	Hechizo Abrir	l	a8c4d6	L
+B	4e8c80	202	319	285	335	Hechizo Abrir	l	b4b4b4	L
+B	4e8c80	12	339	93	355	Abrir	l	ffffff	L
+B	4e8c80	106	339	189	355	Abrir	l	a8c4d6	L
+B	4e8c80	202	339	285	355	Abrir	l	b4b4b4	L
+B	4e8c80	12	359	93	375	Salir	l	ffffff	L
+B	4e8c80	106	359	189	375	Salir	l	a8c4d6	L
+B	4e8c80	202	359	285	375	Salir	l	b4b4b4	L
+B	4e8c80	14	396	112	412	Comprar	l	ffffff	L
+B	4e8c80	126	396	226	412	Comprar	l	a8c4d6	L
+B	4e8c80	241	396	341	412	Comprar	l	b4b4b4	L
+B	4e8c80	14	416	112	432	Vender	l	ffffff	L
+B	4e8c80	126	416	226	432	Vender	l	a8c4d6	L
+B	4e8c80	241	416	341	432	Vender	l	b4b4b4	L
+B	4e8c80	14	436	112	452	Bolsa Siervo	l	ffffff	L
+B	4e8c80	126	436	226	452	Bolsa Siervo	l	a8c4d6	L
+B	4e8c80	241	436	341	452	Bolsa Siervo	l	b4b4b4	L
+B	4e8c80	14	456	112	472	Dividir GP	l	ffffff	L
+B	4e8c80	126	456	226	472	Dividir GP	l	a8c4d6	L
+B	4e8c80	241	456	341	472	Dividir GP	l	b4b4b4	L
+B	4e8c80	14	476	112	492	Reunir GP	l	ffffff	L
+B	4e8c80	126	476	226	492	Reunir GP	l	a8c4d6	L
+B	4e8c80	241	476	341	492	Reunir GP	l	b4b4b4	L
+
+B	4a8480	95	304	97	317	 	l
+B	4a8480	191	304	193	317	 	l
+B	4a8480	287	304	300	317	 	l
+B	4a8480	95	324	97	337	 	l
+B	4a8480	191	324	193	337	 	l
+B	4a8480	287	324	300	337	 	l
+B	4a8480	95	344	97	357	 	l
+B	4a8480	191	344	193	357	 	l
+B	4a8480	287	344	300	357	 	l
+B	4a8480	95	364	97	377	 	l
+B	4a8480	191	364	193	377	 	l
+B	4a8480	287	364	300	377	 	l
+B	4a8480	95	384	97	397	 	l
+B	4a8480	191	384	193	397	 	l
+B	4a8480	287	384	300	397	 	l
+B	4a8480	95	404	97	417	 	l
+B	4a8480	191	404	193	417	 	l
+B	4a8480	287	404	300	417	 	l
+B	4a8480	95	424	97	437	 	l
+B	4a8480	191	424	193	437	 	l
+B	4a8480	287	424	300	437	 	l
+B	4a8480	95	444	97	457	 	l
+B	4a8480	191	444	193	457	 	l
+B	4a8480	287	444	300	457	 	l
+B	4a8480	95	464	97	477	 	l
+B	4a8480	191	464	193	477	 	l
+B	4a8480	287	464	300	477	 	l
+B	4a8480	95	484	97	497	 	l
+B	4a8480	191	484	193	497	 	l
+B	4a8480	287	484	300	497	 	l
+B	4a8480	355	3	454	16	Registro aventura	l
+B	4a8480	355	23	454	36	Registro aventura	l
+B	4a8480	355	43	454	56	Registro aventura	l
+B	4a8480	355	63	454	76	En descanso	l
+B	4a8480	355	83	454	96	En descanso	l
+B	4a8480	355	103	454	116	En descanso	l
+B	4a8480	355	123	454	136	Opción	l
+B	4a8480	355	143	454	156	Opción	l
+B	4a8480	355	163	454	176	Opción	l

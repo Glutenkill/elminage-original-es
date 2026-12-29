@@ -1,0 +1,83 @@
+T	610c80	0	345	0	20	23	20
+B	610c80	13	5	110	18	Persona izquierda	l	ffffff
+B	610c80	121	5	225	18	Persona izquierda	l	a8c4d6
+B	610c80	243	5	339	18	Persona izquierda	l	b4b4b4
+B	610c80	13	25	110	38	Persona central	l	ffffff
+B	610c80	121	25	225	38	Persona central	l	a8c4d6
+B	610c80	243	25	339	38	Persona central	l	b4b4b4
+B	610c80	13	45	110	58	Persona derecha	l	ffffff
+B	610c80	121	45	225	58	Persona derecha	l	a8c4d6
+B	610c80	243	45	339	58	Persona derecha	l	b4b4b4
+B	610c80	13	65	110	78	General	l	ffffff
+B	610c80	121	65	225	78	General	l	a8c4d6
+B	610c80	243	65	339	78	General	l	b4b4b4
+B	610c80	13	85	110	98	Batalla	l	ffffff
+B	610c80	121	85	225	98	Batalla	l	a8c4d6
+B	610c80	243	85	339	98	Batalla	l	b4b4b4
+B	610c80	13	105	110	118	Mazmorra	l	ffffff
+B	610c80	121	105	225	118	Mazmorra	l	a8c4d6
+B	610c80	243	105	339	118	Mazmorra	l	b4b4b4
+B	610c80	13	125	110	138	Predeterm.	l	ffffff
+B	610c80	121	125	225	138	Predeterm.	l	a8c4d6
+B	610c80	243	125	339	138	Predeterm.	l	b4b4b4
+B	610c80	13	145	110	158	Plaza Cristal Azul	l	ffffff
+B	610c80	121	145	225	158	Plaza Cristal Azul	l	a8c4d6
+B	610c80	243	145	339	158	Plaza Cristal Azul	l	b4b4b4
+B	610c80	13	165	110	178	Galería de Yula	l	ffffff
+B	610c80	121	165	225	178	Galería de Yula	l	a8c4d6
+B	610c80	243	165	339	178	Galería de Yula	l	b4b4b4
+B	610c80	13	185	110	198	Palacio Central	l	ffffff
+B	610c80	121	185	225	198	Palacio Central	l	a8c4d6
+B	610c80	243	185	339	198	Palacio Central	l	b4b4b4
+B	610c80	13	205	110	218	Frente Escenario	l	ffffff
+B	610c80	121	205	225	218	Frente Escenario	l	a8c4d6
+B	610c80	243	205	339	218	Frente Escenario	l	b4b4b4
+B	610c80	13	225	110	238	Tienda Capello	l	ffffff
+B	610c80	121	225	225	238	Tienda Capello	l	a8c4d6
+B	610c80	243	225	339	238	Tienda Capello	l	b4b4b4
+B	610c80	13	245	110	258	Carpa Oficial	l	ffffff
+B	610c80	121	245	225	258	Carpa Oficial	l	a8c4d6
+B	610c80	243	245	339	258	Carpa Oficial	l	b4b4b4
+B	610c80	13	265	110	278	Lista consejos	l	ffffff
+B	610c80	121	265	225	278	Lista consejos	l	a8c4d6
+B	610c80	243	265	339	278	Lista consejos	l	b4b4b4
+B	610c80	13	285	110	298	Oficina consejos	l	ffffff
+B	610c80	121	285	225	298	Oficina consejos	l	a8c4d6
+B	610c80	243	285	339	298	Oficina consejos	l	b4b4b4
+B	610c80	13	305	110	318	Meow Meow Mutt	l	ffffff
+B	610c80	121	305	225	318	Meow Meow Mutt	l	a8c4d6
+B	610c80	243	305	339	318	Meow Meow Mutt	l	b4b4b4
+B	610c80	13	325	110	338	Sala Secretaría	l	ffffff
+B	610c80	121	325	225	338	Sala Secretaría	l	a8c4d6
+B	610c80	243	325	339	338	Sala Secretaría	l	b4b4b4
+B	610c80	13	345	110	358	Capilla Descanso	l	ffffff
+B	610c80	121	345	225	358	Capilla Descanso	l	a8c4d6
+B	610c80	243	345	339	358	Capilla Descanso	l	b4b4b4
+B	610c80	13	365	110	378	Tienda	l	ffffff
+B	610c80	121	365	225	378	Tienda	l	a8c4d6
+B	610c80	243	365	339	378	Tienda	l	b4b4b4
+B	610c80	13	385	110	398	Catedral	l	ffffff
+B	610c80	121	385	225	398	Catedral	l	a8c4d6
+B	610c80	243	385	339	398	Catedral	l	b4b4b4
+B	610c80	13	405	110	418	Sobre los Dioses	l	ffffff
+B	610c80	121	405	225	418	Sobre los Dioses	l	a8c4d6
+B	610c80	243	405	339	418	Sobre los Dioses	l	b4b4b4
+B	610c80	13	425	110	438	Rezar	l	ffffff
+B	610c80	121	425	225	438	Rezar	l	a8c4d6
+B	610c80	243	425	339	438	Rezar	l	b4b4b4
+B	610c80	13	445	110	458	Oír historia	l	ffffff
+B	610c80	121	445	225	458	Oír historia	l	a8c4d6
+B	610c80	243	445	339	458	Oír historia	l	b4b4b4
+T	651480	0	345	0	20	13	20
+B	651480	13	5	110	18	Galería Pinturas	l	ffffff
+B	651480	121	5	225	18	Galería Pinturas	l	a8c4d6
+B	651480	243	5	339	18	Galería Pinturas	l	b4b4b4
+B	651480	13	25	110	38	Historia registrada	l	ffffff
+B	651480	121	25	225	38	Historia registrada	l	a8c4d6
+B	651480	243	25	339	38	Historia registrada	l	b4b4b4
+B	651480	13	45	110	58	Puerta interior	l	ffffff
+B	651480	121	45	225	58	Puerta interior	l	a8c4d6
+B	651480	243	45	339	58	Puerta interior	l	b4b4b4
+B	651480	13	65	110	78	Charlar	l	ffffff
+B	651480	121	65	225	78	Charlar	l	a8c4d6
+B	651480	243	65	339	78	Charlar	l	b4b4b4

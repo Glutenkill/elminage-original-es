@@ -1,0 +1,23 @@
+12	0	165	13	Posición actual	l
+12	15	165	29	Entrada	l
+12	31	165	45	Evento	l
+12	47	165	61	Manantial	l
+12	63	165	77	Puerta	l
+12	79	165	93	Puerta cerrada	l
+12	95	165	109	Puerta de evento	l
+12	111	165	125	Monstruo	l
+12	127	165	141	Piedra	l
+12	143	165	157	Escalera arriba	l
+12	159	165	173	Escalera abajo	l
+12	175	165	189	Suelo móvil	l
+12	191	165	205	Suelo giratorio	l
+12	207	165	221	Suelo dañino	l
+12	223	165	237	Trampilla	l
+12	239	165	253	Foso	l
+12	255	165	269	Teletransporte	l
+12	271	165	285	Salida de teleport	l
+12	287	165	301	Zona oscura	l
+12	303	165	317	Solo al levitar	l
+12	319	165	333	Zona antimagia	l
+12	335	165	349	Grupo aniquilado	l
+12	351	165	365	NO ENTRAR por teleport	l

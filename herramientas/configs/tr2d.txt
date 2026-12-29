@@ -1,0 +1,15 @@
+41|¿Buscar?{1B00}
+53|¡Resbalas!{1B01}{1B00}
+58|Salís de la zona.{1B01}{1B00}
+70|Ogro se fue.{1B01}{1B00}
+84|Este es nuestro campeón anterior.{1B01}{1B00}
+91|¡Dicen que sois unos canallas!{1B01}{1B04}¿¡Qué decís!?{1B01}{1B00}
+120|¡Gracias, amigo!{1B01}{1B00}
+146|Una bestia divina se{1B0D}alza ante vosotros.{1B01}Habla con presencia abrumadora.{1B01}{1B00}
+167|¿Ofrecer Rollfan?{1B00}
+168|Rollfan dado.{1B01}{1B00}
+179|¿Devolver Llama Sagrada?{1B00}
+231|{1B0E}*   El Perro Miau Miau       *{1B0D}*   compra objetos de 0 GP.  *{1B0F}{1B01}{1B00}
+248|{1B0D}{1B0E}*   Entregaste a Mad Dog Morgan *{1B0F}{1B01}{1B00}
+258|En el piso alto del Colmillo del Dragón,{1B01}una barrera protege el mundo de la oscuridad.{1B01}{1B04}Dicen que los Dioses la crearon{1B0D}con los Seis Anillos.{1B01}{1B04}Los Seis Anillos son:{1B01}el Anillo de la Vida de Ildorah,{1B01}el del Cambio de Ashtare,{1B01}{1B04}el de la Destrucción de Rosela,{1B01}el del Espacio de Void,{1B01}el del Tiempo de Naru,{1B01}{1B04}y el último,{1B0D}el de la Existencia de Dehain.{1B01}{1B04}Mientras nadie los toque,{1B0D}la barrera se mantendrá.{1B01}{1B00}
+261|{1B0E}*   Ya puedes elegir el Icono   *{1B0D}*   de Cara que prefieras.     *{1B0F}{1B01}{1B00}

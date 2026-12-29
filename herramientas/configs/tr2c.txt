@@ -1,0 +1,58 @@
+25|Ya veo.{1B01}{1B00}
+29|Esta casilla es...{1B01}{1B04}{1B0E}Esta casilla es...{1B0F}¡trampa!{1B01}¡Adiós, pardillos!!{1B01}{1B00}
+47|Apareció una sombra.{1B00}
+48|No apareció sombra.{1B00}
+49|Escóndete ya.{1B00}
+50|Contenéis el aliento{1B0D}hasta que pase el peligro.{1B01}{1B04}La sombra se desvanece{1B0D}tan de repente como vino.{1B01}{1B00}
+58|Abandonáis la zona.{1B01}{1B00}
+59|Echáis a los Carbunclos.{1B01}{1B00}
+64|Vencéis a quien estaba.{1B01}{1B00}
+65|Repelís la luz extraña.{1B01}{1B00}
+70|El Ogro se fue.{1B01}{1B00}
+105|Vencéis a las Aves.{1B01}{1B00}
+106|Soy Caballero Templario...y aun así...{1B01}Si no defiendo...este templo...{1B01}Ofrecí...mi alma...a...este...emblema...{1B01}{1B00}
+107|El caballero se desvanece.{1B01}{1B00}
+117|¿Nuevos inquilinos?{1B01}{1B00}
+119|Aunque lo vencierais,{1B0D}Diares es un gran rey.{1B01}¡Lo seguiría a donde fuera!{1B01}{1B00}
+128|Por fin perdí en fuerza.{1B01}Quizá deba retirarme...{1B01}{1B00}
+130|Ogros y Goblins nunca se han llevado{1B0D}bien, pero siempre hemos estado juntos.{1B01}Eso no cambiará.{1B01}{1B00}
+131|ayudaremos en lo que podamos.{1B01}{1B00}
+145|Pegaso aparece.{1B01}{1B00}
+146|Una bestia divina y majestuosa{1B0D}se alza ante vosotros.{1B01}Habla con presencia abrumadora.{1B01}{1B00}
+153|Ya veo.{1B0D}Que volvamos a vernos, sabio.{1B01}{1B00}
+158|¡Necio!!{1B01}{1B04}¡Es absurdo confiar en la fuerza{1B0D}en Parthenes, tierra de sabiduría!{1B01}{1B04}Como guardiana, ¡acabaré{1B0D}con vuestras almas impuras!{1B01}{1B00}
+168|Rollfan ofrecido.{1B01}{1B00}
+176|...No puedo vendéroslo.{1B01}{1B00}
+178|...Os falta dinero.{1B01}{1B00}
+180|Llama devuelta.{1B01}{1B00}
+181|Vencéis al Fénix.{1B01}{1B00}
+186|Maristelle, ahora Jessabella,{1B0D}calla satisfecha.{1B01}{1B00}
+193|Ya casados con el monstruo,{1B0D}¡podéis invocarlo cuando queráis!{1B01}{1B00}
+195|¿Sois cobardes?!{1B01}¡Me equivoqué!!{1B01}{1B00}
+197|¡Cuidaos, mis seguidores!{1B01}¡Os estaré agradecida!!{1B01}{1B00}
+199|Llenad los Grales en Hadaar.{1B01}{1B00}
+200|¡Vencer al Fantasma del Caballero{1B0D}que aparece en Nivenah!{1B01}{1B00}
+202|¡Id y luchad!!{1B01}{1B00}
+203|¿Dar el Gatito a Zorah?{1B00}
+204|¿Eh...? ¿Por qué me lo enseñáis?{1B01}Basta para...detener...{1B0D}mi corazón... ¡AH-!{1B01}{1B00}
+208|Rezáis a Rosela.{1B01}{1B00}
+213|{1B0E}{1B0D}{B|Aumenta mucho el botín raro.}{1B0F}{1B01}{1B00}
+214|¡Echad a estos Ogros!{1B00}
+216|¡Lo sé todo!{1B0D}¡Volved!{1B01}{1B00}
+217|¡Ohhhh!{1B0D}¡Estoy muy solo!{1B01}Y ahora, deprimido...{1B01}{1B00}
+223|¿Y?{1B00}
+231|{1B0E}{B|El Perro Miau Miau}{1B0D}{B|compra objetos de 0 GP.}{1B0F}{1B01}{1B00}
+232|¿Por qué-?!{1B01}{1B00}
+238|Eso no está bien.{1B01}El maestro Rambino{1B0D}se ha quedado mudo.{1B01}{1B00}
+241|¡Bien!{1B01}{1B00}
+248|{1B0D}{1B0E}{B|Entregaste a Mad Dog Morgan}{1B0F}{1B01}{1B00}
+251|¿Es el Anillo de la Destrucción?{1B0D}¡Me alegro de que lo hallarais!{1B01}{1B00}
+261|{1B0E}{B|Ya puedes elegir el Icono de Cara}{1B0D}{B|que quieras.}{1B0F}{1B01}{1B00}
+263|¿Ceremonia del Renacer?{1B00}
+276|¿Qué...?{1B01}¡Dádmelo ya, tontos!!{1B01}{1B00}
+277|Mokare se desvaneció.{1B01}{1B00}
+278|Sephrina se desvaneció.{1B01}{1B00}
+279|?{1B00}Sí{1B00}No{1B00}Anillo Creación{1B00}Anillo Cambio{1B00}Anillo Destrucc.{1B00}Anillo Espacio{1B00}Anillo Tiempo{1B00}
+280|escuchó plegarias.{1B01}{1B00}
+281|Rezáis a Ildorah la Creadora.{1B01}{1B00}
+273|La mujer se desvanece.{1B01}{1B00}

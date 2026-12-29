@@ -1,0 +1,56 @@
+T	365c80	0	345	96	20	6	20
+B	365c80	13	101	110	114	Personaje	l	ffffff
+B	365c80	121	101	225	114	Personaje	l	a8c4d6
+B	365c80	243	101	339	114	Personaje	l	b4b4b4
+B	365c80	13	121	110	134	Identificar	l	ffffff
+B	365c80	121	121	225	134	Identificar	l	a8c4d6
+B	365c80	243	121	339	134	Identificar	l	b4b4b4
+B	365c80	13	141	110	154	Orden del grupo	l	ffffff
+B	365c80	121	141	225	154	Orden del grupo	l	a8c4d6
+B	365c80	243	141	339	154	Orden del grupo	l	b4b4b4
+B	365c80	13	161	110	174	Hablar	l	ffffff	L
+B	365c80	121	161	225	174	Hablar	l	a8c4d6	L
+B	365c80	243	161	339	174	Hablar	l	b4b4b4	L
+B	365c80	13	181	110	194	Atrás	l	ffffff
+B	365c80	121	181	225	194	Atrás	l	a8c4d6
+B	365c80	243	181	339	194	Atrás	l	b4b4b4
+B	365c80	13	201	110	214	Mapa Mundi	l	ffffff
+B	365c80	121	201	225	214	Mapa Mundi	l	a8c4d6
+B	365c80	243	201	339	214	Mapa Mundi	l	b4b4b4
+T	365c80	0	290	216	20	12	20
+B	365c80	13	221	92	234	Magia	l	ffffff
+B	365c80	105	221	187	234	Magia	l	a8c4d6
+B	365c80	200	221	284	234	Magia	l	b4b4b4
+B	365c80	13	241	92	254	Objeto	l	ffffff
+B	365c80	105	241	187	254	Objeto	l	a8c4d6
+B	365c80	200	241	284	254	Objeto	l	b4b4b4
+B	365c80	13	261	92	274	Bolsa Siervo	l	ffffff
+B	365c80	105	261	187	274	Bolsa Siervo	l	a8c4d6
+B	365c80	200	261	284	274	Bolsa Siervo	l	b4b4b4
+B	365c80	13	281	92	294	Personaje	l	ffffff
+B	365c80	105	281	187	294	Personaje	l	a8c4d6
+B	365c80	200	281	284	294	Personaje	l	b4b4b4
+B	365c80	13	301	92	314	Dividir GP	l	ffffff
+B	365c80	105	301	187	314	Dividir GP	l	a8c4d6
+B	365c80	200	301	284	314	Dividir GP	l	b4b4b4
+B	365c80	13	321	92	334	Reunir GP	l	ffffff
+B	365c80	105	321	187	334	Reunir GP	l	a8c4d6
+B	365c80	200	321	284	334	Reunir GP	l	b4b4b4
+B	365c80	13	341	92	354	Atrás	l	ffffff
+B	365c80	105	341	187	354	Atrás	l	a8c4d6
+B	365c80	200	341	284	354	Atrás	l	b4b4b4
+B	365c80	13	361	92	374	Equipo	l	ffffff
+B	365c80	105	361	187	374	Equipo	l	a8c4d6
+B	365c80	200	361	284	374	Equipo	l	b4b4b4
+B	365c80	13	381	92	394	Usar objeto	l	ffffff	L
+B	365c80	105	381	187	394	Usar objeto	l	a8c4d6	L
+B	365c80	200	381	284	394	Usar objeto	l	b4b4b4	L
+B	365c80	13	401	92	414	Dar objeto	l	ffffff	L
+B	365c80	105	401	187	414	Dar objeto	l	a8c4d6	L
+B	365c80	200	401	284	414	Dar objeto	l	b4b4b4	L
+B	365c80	13	421	92	434	Tirar objeto	l	ffffff	L
+B	365c80	105	421	187	434	Tirar objeto	l	a8c4d6	L
+B	365c80	200	421	284	434	Tirar objeto	l	b4b4b4	L
+B	365c80	13	441	92	454	Identificar	l	ffffff
+B	365c80	105	441	187	454	Identificar	l	a8c4d6
+B	365c80	200	441	284	454	Identificar	l	b4b4b4

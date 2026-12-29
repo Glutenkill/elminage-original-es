@@ -1,0 +1,201 @@
+82|¡Bienvenidos, bienvenidos todos!{1B01}Este es el lugar de la{1B0D}Fiesta Mágica.{1B01}{1B04}¡Quien tenga entrada, por aquí!{1B01}{1B04}Lo siento, pero sin entrada{1B01}no se puede pasar. ¡Volved{1B0D}cuando tengáis una!{1B01}{1B00}
+83|¡Volved cuando queráis! ¡Os espero!{1B01}{1B00}
+84|¡Por cierto, este es nuestro anterior campeón!{1B01}{1B00}
+85|Ji ji ji.{1B0D}¡Aún no es suficiente!{1B01}{1B04}¡Subestimar al maestro Nambino{1B0D}solo trae problemas!{1B01}{1B00}
+86|¡Volved pronto!{1B01}{1B00}
+87|¿Qué os parece? No ganaréis nada,{1B0D}pero ¿me ayudaríais a buscar{1B0D}los Tres Tesoros Reales?{1B01}{1B04}Seguiré buscando en el palacio.{1B01}Si halláis algo fuera,{1B0D}me gustaría saberlo.{1B01}{1B04}Gracias, y perdón por las molestias.{1B01}{1B00}
+88|¡Madre mía! ¡Muchas gracias!{1B0D}¡No hay palabras para agradecéroslo!{1B01}Ah, es verdad... Tengo algo.{1B01}{1B04}Tomad, como muestra de gratitud.{1B0D}¡Aceptadlo!{1B01}{1B00}
+89|¡Eh, esa es una pieza de Dekku!{1B01}¡La habéis traído! ¡Lo habéis logrado!{1B01}{1B04}¡Es la última pieza!{1B01}{1B00}
+90|Los aventureros usaron las piezas{1B0D}reunidas y repararon a la Muñeca Mágica.{1B01}{1B00}
+91|¡Estos dicen que sois unos canallas!{1B01}{1B04}¿¡Qué estáis diciendo!?{1B01}{1B00}
+92|Bien...{1B0D}¡Llevadme a la Plaza del Cristal Azul!{1B01}{1B00}
+93|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 5 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+94|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 6 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+95|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 4 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+96|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 7 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+97|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 3 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+98|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 8 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+99|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 9 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+100|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 11 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+101|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 10 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+102|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 12 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+103|¿Sacar agua?{1B00}
+104|Este es el Templo Sumergido.{1B01}Creo ver sus pilares al norte.{1B0D}Cerca está la entrada.{1B01}{1B04}Pero el templo está bajo el agua,{1B0D}así que no podréis respirar.{1B01}Necesitaréis la Semilla de Aire, un objeto de alquimia.{1B01}{1B04}¿Qué pasa si entráis sin ella?{1B01}Os ahogaréis sin remedio.{1B01}Tendréis unos 30 segundos de vida.{1B01}{1B04}La verdad, yo probé a bucear{1B0D}ahí abajo, pero sin la{1B0D}Semilla de Aire es imposible.{1B01}{1B04}Si pensáis ir,{1B0D}id bien preparados.{1B01}¿Entendido?{1B01}{1B00}
+105|Habéis derrotado a las Aves Emperador.{1B01}{1B00}
+106|Soy un Caballero Templario...y sin embargo...{1B01}Si no puedo defender...este templo...{1B01}Ofrecí...mi alma...a...este...emblema...{1B01}{1B00}
+107|El caballero se desvanece lentamente.{1B01}{1B00}
+108|Las puertas del agua están oxidadas{1B0D}y no hay señales de que cedan.{1B01}{1B00}
+109|¡Aquí no vienen muchos clientes!{1B01}¿Qué noticias hay de Trangelda{1B0D}y Nova Kallis?{1B01}{1B00}
+110|¡Me interesan los hechizos de otras tierras!{1B0D}¡Los estudio todos! ¡Los nombres{1B0D}cambian según el lugar!{1B01}{1B04}¿Alguno lanza hechizos?{1B01}Aunque el efecto no cambia, ¡es{1B0D}divertido darles un toque personal!{1B01}{1B00}
+111|¡No me fío de los Hotlet!!{1B01}¡Hablan bien, pero{1B0D}siempre parece que traman algo!{1B01}{1B00}
+112|Suerte que no soy Valmore.{1B01}¡Valmore es mucho más fuerte{1B0D}que el resto de los Ogros!{1B01}{1B04}No dudaría en mataros{1B0D}si os pillara de mal humor.{1B01}{1B00}
+113|Los Orcos y Goblins vienen a veces,{1B0D}pero hacen lo que quieren.{1B01}{1B04}Dicen que algunos fueron a Heim{1B0D}a echar un vistazo y se quedaron.{1B01}{1B00}
+114|¿Eh?{1B01}¿Qué os trae por aquí?{1B01}{1B00}
+115|¿Algo se cuece en el Colmillo del Dragón?{1B01}{1B04}Los maestros Diares y Yawgma lo saben.{1B01}Pero al maestro Valmore{1B0D}no le importa nada.{1B01}{1B00}
+116|No debería decíroslo, pero...{1B01}{1B04}¿No es raro que los Ogros tengan viñedo?{1B01}Yo habría construido{1B0D}un coliseo...{1B01}{1B00}
+117|¿Qué es esto? ¿Nuevos inquilinos?{1B01}{1B00}
+118|No puedo daros nada.{1B01}Primero preguntad al maestro Diares.{1B01}{1B00}
+119|¡Aunque lo vencierais,{1B0D}el maestro Diares es un gran rey!{1B01}¡Lo seguiría a donde fuera!{1B01}{1B00}
+120|¡Gracias, amigo!{1B01}{1B00}
+121|¿Darle las Tijeras de Podar?{1B00}
+122|*   También podéis registrar Ogros y      *{1B0D}*   Goblins en el Campo de Entrenamiento. *{1B01}{1B00}
+123|¿Qué...?{1B0D}Esperaba que me ayudarais...{1B01}{1B00}
+124|¡Qué divertido!{1B0D}¡Ahora me toca a mí!{1B01}{1B00}
+125|Os han descubierto.{1B01}{1B00}
+126|Este no es sitio para vosotros.{1B01}No diré más. Mejor marchaos.{1B01}{1B00}
+127|¡Ja ja! ¿Os echáis atrás?{1B01}Es lo que se espera de unos debiluchos.{1B01}¡Sois un estorbo! ¡Fuera de mi vista!!{1B01}{1B00}
+128|Por fin he perdido en una prueba de fuerza.{1B01}Quizá debería pensar en retirarme...{1B01}{1B00}
+129|¡Volved a casa sin desviaros!{1B01}{1B00}
+130|Hasta ahora la relación entre Ogros y Goblins{1B0D}ha sido tensa, pero siempre hemos estado juntos.{1B01}Eso no cambiará.{1B01}{1B00}
+131|os ayudaremos en lo que podamos.{1B01}{1B00}
+132|Para hacerte amigo de estos dos necesitas{1B0D}al menos dos huecos libres en el grupo.{1B01}No pongas más de cuatro personas.{1B01}{1B00}
+133|Yawgma y Valmore no están.{1B01}{1B00}
+134|Soy el señor de los poderes del silencio.{1B01}De los 22 Arcanos, mis amigos son 13.{1B01}Cumplo mi deber en silencio.{1B01}{1B04}Si la corriente fluye con fuerza,{1B0D}iluminaré tu camino.{1B01}{1B00}
+135|Soy el señor de los poderes del movimiento.{1B01}De los 22 Arcanos, mis amigos son 9.{1B01}Cada instante brilla con fuerza violenta.{1B01}{1B04}Si purificas las llamas,{1B0D}iluminaré tu camino.{1B01}{1B00}
+136|Al plantaros ante la puerta,{1B0D}el suelo retumbó y empezó a abrirse.{1B01}{1B00}
+137|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Eternidad es el Camino del Agua}{1B0F}{1B01}{1B0E}{B|La Fugacidad es el Camino del Fuego}{1B0F}{1B01}{1B0E}{B|Puedes cruzar por cualquiera.}{1B0F}{1B01}{1B00}
+138|La muñeca cayó al suelo con estrépito{1B0D}y recuperó su posición anterior.{1B01}{1B00}
+139|Lejos, al norte, las estrellas brillan.{1B01}{1B00}
+140|Ya veo. Qué lástima.{1B01}{1B00}
+141|Ji ji ¡No os enfadéis! Solo era una prueba.{1B01}No tramo nada,{1B0D}así que no os enfadéis... ¿vale?{1B01}{1B04}Os contaré algo bueno, ya que me{1B0D}habéis dado tan buen rato.{1B01}{1B04}Parthenes tiene otro piso.{1B0D}Pero para llegar necesitaréis{1B01}{1B04}Eso sí,{1B0D}el permiso de Pegaso.{1B01}{1B04}Si buscáis bajo la lámpara,{1B0D}oiréis una historia interesante.{1B01}Si queréis, probad.{1B01}{1B00}
+142|Vaya, vaya. Mira que llegar tan lejos.{1B0D}¡Los acertijos y trampas{1B01}habrán sido difíciles!{1B01}{1B04}Os invito a uniros a nosotros{1B0D}en esta velada espléndida{1B0D}como mis invitados especiales.{1B01}{1B04}¡Relajaos y disfrutad!{1B01}{1B00}
+143|Este banquete es propio{1B0D}de nobles como nosotros.{1B01}¡Los de baja cuna, marchaos!{1B01}{1B00}
+144|¡Hola! ¡Bienvenidos!{1B01}A mí también me invitaron esta noche.{1B01}{1B04}Ya que vine, quisiera saludar{1B0D}a la Esfinge... Pero será{1B01}difícil que nos reciba.{1B01}{1B00}
+145|Pegaso aparece ante vosotros.{1B01}{1B00}
+146|Una bestia divina y majestuosa{1B0D}se alza ante vosotros. Habla con{1B01}una presencia abrumadora.{1B01}{1B00}
+147|Muy bien, pasad.{1B01}{1B00}
+148|La Esfinge mueve la cola, complacida.{1B01}{1B00}
+149|Lo esperable de quienes aprobé.{1B01}{1B00}
+150|Entonces está decidido. Si es lo{1B0D}que deseas, acepto tu desafío.{1B01}Pero soy...fuerte.{1B01}{1B00}
+151|...Hace tiempo que no lucho.{1B01}Pero estas cosas pasan.{1B01}{1B00}
+152|Correcto. No hay razón para luchar.{1B01}No hay que hacer lo que no tiene razón.{1B01}{1B00}
+153|Ya veo.{1B0D}Que nos encontremos de nuevo, sabio.{1B01}{1B00}
+154|Así pues, vuelve por donde viniste.{1B01}Los sabios merecen mi favor.{1B01}Volvamos a vernos si hay ocasión.{1B01}{1B00}
+155|¡Oh! ¿Así que no eres digno?{1B01}No hace falta más. Vete.{1B01}{1B00}
+156|Excelente. Comencemos.{1B01}{1B00}
+157|Necio...{1B0D}Vuelve de donde vienes.{1B01}{1B00}
+158|¡Necio!!{1B01}{1B04}¡Es absurdo confiar en la fuerza{1B0D}en Parthenes, tierra gobernada{1B0D}por la sabiduría!{1B01}{1B04}Con el poder que me otorga mi cargo{1B0D}de guardiana, ¡acabaré con vuestras almas impuras!{1B01}{1B00}
+159|Habéis matado a la Esfinge.{1B01}{1B00}
+160|¿Qué, te rindes?{1B01}...Qué aburrido.{1B01}Haz lo que quieras.{1B01}{1B00}
+161|Soy la guardiana de este lugar.{1B01}Largo de aquí, holgazán.{1B01}{1B00}
+162|¿Desafiar a la Esfinge?{1B00}Responder preguntas.{1B00}Abrirse paso a la fuerza.{1B00}Rendirse.{1B00}{1B00}¿Qué asunto te trae hoy?{1B00}Quiero pasar.{1B00}Responder preguntas.{1B00}¡Desafiar!{1B00}Nada.{1B00}
+163|La Esfinge mueve la cola, satisfecha.{1B01}{1B00}
+164|La Esfinge os mira con ojos fríos.{1B01}{1B00}
+165|Habéis traído el Rollfan como ofrenda.{1B01}{1B00}
+166|Hay un pedestal.{1B01}{1B00}
+167|¿Ofrecer el Rollfan?{1B00}
+168|Rollfan ofrecido.{1B01}{1B00}
+169|Capello se une al grupo.{1B01}{1B00}
+170|Qué pena.{1B01}Lo entiendo. Buscaré a otro.{1B01}¡Hasta otra!{1B01}{1B00}
+171|Aquí no hay nada.{1B01}{1B00}
+172|Parece que alguien ha vivido aquí.{1B01}{1B00}
+173|¿¡No lo cogéis...?!{1B01}Así que no queréis ni a mí ni mi recuerdo...{1B01}Ya veo...{1B01}{1B00}
+174|Qué satisfacción...{1B01}{1B04}Sois los primeros que{1B0D}se llevan tanto...{1B01}Ya puedo morir feliz...{1B01}{1B00}
+175|...Solo mirabais, ¿eh?{1B01}{1B00}
+176|...Entonces no puedo vendéroslo.{1B01}{1B00}
+177|No podéis llevar más objetos.{1B01}{1B00}
+178|...No tenéis dinero suficiente.{1B01}{1B00}
+179|¿Devolver la Llama Sagrada?{1B00}
+180|Llama Sagrada devuelta.{1B01}{1B00}
+181|Habéis derrotado al Fénix.{1B01}{1B00}
+182|Dentro de la torre, la barrera se extiende{1B0D}por todos los rincones. Gracias a vosotros,{1B0D}la barrera del Colmillo se ha restaurado.{1B01}{1B00}
+183|Os preguntáis para qué sirve esta sala.{1B01}Solo hay una mesa y algo{1B0D}que parece un cuaderno.{1B01}{1B00}
+184|Así que encontrasteis el diario.{1B01}{1B04}Hmm...{1B01}Algo me extrañaba.{1B0D}¡Esta sección está del revés!{1B01}{1B04}Para devolverla a la normalidad y{1B0D}entrar en la sala de control, hay{1B0D}que poner en marcha el reactor mágico.{1B01}{1B04}Según el diario, los interruptores{1B0D}del reactor están en dos lugares.{1B01}¿Buscamos uno?{1B01}{1B00}
+185|No sé. Cuando desperté tras el{1B01}incidente que liberó magia aquí,{1B0D}¡ya estaba así!{1B01}{1B00}
+186|Maristelle, ahora Jessabella,{1B0D}permanece en silencio satisfecha.{1B01}{1B00}
+187|¡Bienvenidos a la Consulta Matrimonial de Belnaf!{1B0D}¡Apoyamos el amor prohibido{1B0D}entre aventureros y monstruos!{1B01}{1B04}Si nos dais tres ofrendas,{1B0D}os haremos una boda fantástica.{1B01}{1B00}
+188|¡Ay, no!{1B0D}No encuentro monstruos compañeros.{1B0D}No podéis casaros sin invocar uno.{1B01}{1B00}
+189|¡NOOO! ¡No podemos celebrar{1B0D}la boda sin ofrenda!{1B01}{1B00}
+190|Elegid tres objetos.{1B0D}(Los entregados desaparecerán.){1B01}{1B00}
+191|¡Bueno, hasta luego!{1B01}
+192|¡NOOO!{1B0D}E-entiendo. No queda más{1B01}que cancelar la ceremonia.{1B01}{1B00}
+193|¡Ahora que os habéis casado con el monstruo,{1B0D}podéis invocarlo cuando queráis!{1B01}{1B00}
+194|Ves un extraño altar.{1B01}{1B00}
+195|¿Qué sois, cobardes?!{1B01}¡Me equivoqué con vosotros!!{1B01}{1B00}
+196|Solo...{1B0D}ese Centauro Dragón...{1B0D}¿Quién sería?{1B01}{1B04}...Ahora que el peligro pasó,{1B01}puedo ir a investigarlo yo mismo.{1B01}{1B00}
+197|¡Cuidaos, mis queridos seguidores!{1B01}¡Os estaré eternamente agradecida!!{1B01}{1B00}
+198|¡Tenéis que encontrar y destruir{1B0D}el terrible poder de Hadaar!{1B01}{1B00}
+199|Llenad los Grales de Sangre en Hadaar.{1B01}{1B00}
+200|¡Derrotad al Fantasma del Caballero{1B0D}Antiguo que aparece en Nivenah!{1B01}{1B00}
+201|Traed el Agua Bendita del Tiempo{1B0D}que brota bajo Sheba.{1B01}{1B00}
+202|¡Adelante! ¡Id y luchad!!{1B01}{1B00}
+203|¿Dar el Gatito de Agua de Peluche a Zorah?{1B00}
+204|¿Eh...? ¿Por qué me lo enseñáis...?{1B01}Basta para...detener...{1B0D}mi corazón... ¡AH-!{1B01}{1B00}
+205|¿Queréis oírlos también?{1B00}
+206|Bueno, con permiso... *Ejem*{1B01}{1B00}
+207|Bien, quienes pertenecen al Mundo Demoníaco...{1B01}Son la antítesis de los Dioses.{1B01}{1B04}La verdad es que...{1B0D}no quedan documentos que digan{1B0D}adónde fueron ni qué hacían.{1B01}{1B04}Los monstruos, {1B0D}nacimos todos en el mismo mundo,{1B0D}pero ellos vienen del Mundo Demoníaco, así que...{1B01}{1B04}Se rumorea que quizá algunos{1B0D}tienen un lugar en los planes divinos.{1B01}{1B04}Hasta ahí llega{1B0D}nuestra imaginación.{1B01}{1B04}Y aun así...{1B0D}vivimos bajo el amor de los Dioses.{1B0D}Eso es una realidad inquebrantable.{1B01}{1B04}Bien...{1B0D}Eso es todo lo que tengo que decir.{1B01}{1B04}Me alegra haber profundizado{1B0D}vuestra comprensión de los Dioses.{1B01}{1B00}
+208|Elevasteis una plegaria a Rosela.{1B01}{1B00}
+209|A cambio...{1B01}Tomad este amuleto de la suerte{1B0D}para que vuestro viaje sea muy grato.{1B01}{1B00}
+210|¿Eh?{1B01}¿Nos hemos visto antes?{1B01}Bueno, no sé. ¡Ja ja ja!{1B01}{1B00}
+211|Esperaba volver a veros.{1B01}Tomad esto para recordarme.{1B01}{1B00}
+212|{1B0E}{1B0D}{B|Aumenta el botín de objetos raros.}{1B0F}{1B01}{1B00}
+213|{1B0E}{1B0D}{B|Aumenta mucho el botín de objetos raros.}{1B0F}{1B01}{1B00}
+214|¡Por favor, echad a estos Ogros!{1B00}
+215|Entonces, ¿queréis comprar una pista?{1B0D}¿O preferís resolverlo vosotros?{1B01}{1B04}¿Qué es esto?{1B0D}¿Sois de los que quieren{1B0D}resolver todo solos?{1B01}{1B04}¡Ja ja, qué bueno!{1B0D}Jo jo jo.{1B01}{1B04}Vale, os diré algo.{1B0D}No odio a quien se esfuerza{1B0D}por resolver las cosas solo.{1B01}{1B04}¡Seguid así, aventureros anónimos!{1B01}Aquí estaré, podéis venir{1B0D}si de verdad necesitáis ayuda.{1B01}{1B00}
+216|¡No hay nada que yo no sepa!{1B0D}¡Volved cuando queráis!{1B01}{1B00}
+217|¡Ohhhh!{1B0D}¡Pero me siento muy solo!{1B01}Y ahora estoy deprimido...{1B01}{1B00}
+218|¡Desde ahora{1B0D}sois mis mejores amigos!{1B0D}¡Yupi!{1B01}{1B00}
+219|¡Ohhh! ¿Qué haremos?{1B01}¡Estoy preocupado!{1B01}¡Estoy preocupadísimo!{1B01}{1B00}
+220|¡Oh, oh! ¿No necesitáis mi ayuda?{1B01}¡Volved cuando os apetezca!{1B01}{1B00}
+221|Espero que mi saber os sea útil{1B0D}en el viaje.{1B01}{1B00}
+222|¡Madre mía! ¿Qué os pasa?{1B0D}¡No lleváis suficiente dinero!{1B01}¡Mala suerte! ¡Volved, ¿vale?!{1B01}{1B00}
+223|¿Y bien?{1B00}
+224|Lápida Misteriosa obtenida.{1B01}{1B04}Miráis bien la lápida{1B0D}y descubrís que es un altar a Ashtare.{1B01}{1B04}Elevasteis una plegaria en el altar de Ashtare.{1B01}{1B00}
+225|Ay, ay.{1B0D}Ay de mí, lo temía...{1B01}¡Muchachos, no tenéis GP suficientes!{1B01}{1B04}Lo siento,{1B0D}pero no puedo daros menos.{1B01}{1B00}
+226|Ya veo...{1B0D}Pues no hay más que hablar.{1B01}Tendré que buscar a otro.{1B01}{1B00}
+227|¡Ah, son ellos! ¡Gracias por vuestro{1B01}trabajo! ¡Aquí tenéis la recompensa!{1B01}{1B00}
+228|¿¡De verdad!? ¡Gracias, señor cliente!!{1B01}¡Es TAN amable!{1B0D}¡Me encantan los amables!!{1B01}{1B00}
+229|Ay, quiero un Ankh de Sabiduría...{1B01}¡¿Por qué nadie me trae uno?!{1B01}{1B00}
+230|¿Podéis hallar más Ankhs de Sabiduría?{1B01}¡Quiero ser MUY listo{1B0D}para sorprenderos a todos!{1B01}{1B00}
+231|{1B0E}{B|El Perro Miau Miau}{1B0D}{B|ya puede comprar objetos de 0 GP.}{1B0F}{1B01}{1B00}
+232|¿Pero por qué-?!{1B01}{1B00}
+233|¿Eh? ¿Quiénes sois?{1B01}Si no necesitáis nada, marchaos.{1B01}{1B00}
+234|¡Así que me creéis!{1B01}...Las Hadas{1B0D}sois así.{1B01}{1B00}
+235|¡Eh, nada!{1B01}...Las Hadas{1B0D}sois así.{1B01}{1B00}
+236|¿No lo sois? Pues vale.{1B01}{1B00}
+237|Por cierto,{1B0D}¿qué opináis del último ganador?{1B01}{1B00}
+238|Eso no está nada bien.{1B01}El maestro Rambino{1B0D}se ha quedado sin palabras.{1B01}{1B00}
+239|¡Ah, estáis aquí!{1B01}Tengo algo que os gustará.{1B01}...Bueno, es mi agradecimiento.{1B01}{1B04}Si esa muñeca Dekku vaga sola{1B0D}otra vez, quién sabe qué hará.{1B0D}Quiero pediros algo.{1B01}{1B04}Os pedí que volvierais{1B0D}para darte esto.{1B01}Se llama Giorune.{1B01}{1B04}Repara sola el cuerpo de Dekku{1B0D}si se vuelve loca o se daña.{1B01}{1B04}Os dejo a vosotros{1B0D}descubrir cómo usar esta runa.{1B01}{1B04}En ese caso,{1B0D}quisiera que Dekku viva libre a vuestro lado.{1B01}Por desgracia, soy un hombre mezquino.{1B01}{1B04}Enseñadle el mundo por mí.{1B01}Aunque esté mal hecha... Por favor.{1B01}{1B00}
+240|¡Oh, vamos-!{1B0D}No pensé que necesitaría permiso...{1B01}{1B00}
+241|¡Genial!{1B01}{1B00}
+242|Cómo decirlo: al ver esa{1B0D}llama, siento de verdad{1B0D}que no sirve para investigar.{1B01}{1B04}Dejadla. La miraré un rato...{1B01}{1B00}
+243|Ya veo...{1B0D}No debí pediros eso tan a la ligera.{1B01}Lo entiendo. {1B01}{1B00}
+244|Sí...{1B01}Quedó muy bien.{1B01}{1B04}La armadura que hago protege a los Elfos{1B0D}en sus viajes...{1B01}{1B04}Claro, también puedo vendérosla.{1B0D}Comprad si queréis.{1B01}{1B00}
+245|¡Ja ja ja! ¡Por fin lo tengo!{1B01}¡El Anillo del Cambio!{1B01}{1B00}
+246|Toma, bebe esta medicina, cariño.{1B01}¿Y bien? ¿Te encuentras mejor?{1B01}...Ya veo. Descansa y tómatelo con calma.{1B01}{1B00}
+247|*Tos*{1B01}¡Sabía que dirías eso! ¡Os encanta{1B0D}reíros de la desgracia ajena!{1B01}{1B00}
+248|{1B0D}{1B0E}{B|Entregaste a Mad Dog Morgan}{1B0F}{1B01}{1B00}
+249|¿Conseguisteis el anillo de la diosa Naru,{1B01}que nos vela desde más allá del tiempo?{1B01}{1B00}
+250|¿Eh? ¿No será el Anillo del Espacio?{1B01}¡Al fin lo conseguisteis!{1B0D}¡Excelente trabajo!{1B01}{1B00}
+251|¿Es el Anillo de la Destrucción?{1B0D}¡Me alegra que lo hallarais! ¡Excelente!{1B01}{1B00}
+252|¿Es el Anillo del Cambio?{1B01}Aunque movilicé al ejército,{1B0D}no logramos ninguna noticia.{1B01}{1B00}
+253|¡Oh! ¡Sin duda es{1B01}el Anillo de la Creación!{1B0D}¡Nunca dudé de vosotros!{1B01}{1B00}
+254|Aún hay tiempo de sobra.{1B0D}Buscadlos con calma.{1B01}{1B00}
+255|¿Alguna historia interesante?{1B01}Me muero de aburrimiento.{1B01}...No puedo permitírmelo. ¡Ja ja!{1B01}{1B00}
+256|Lo siento, es un Objeto Alquímico{1B0D}que muestra el terreno a tu alrededor,{1B0D}pero se nos ha agotado.{1B01}{1B04}Pero nos quedan las materias primas.{1B0D}¿Por qué no hacéis uno vosotros?{1B01}{1B00}
+257|Ah, habéis vuelto. ¡Os esperaba!{1B0D}Mostradme el Anillo de Joyas.{1B01}{1B04}Hmm... No hay duda.{1B01}Volpa me habló de vuestras habilidades.{1B01}Pero no parecíais tan capaces.{1B01}{1B04}Quizá pueda confiaros esto.{1B01}{1B04}Este incidente empezó en el Colmillo del Dragón.{1B01}Siendo aventureros, seguro que{1B0D}habéis oído hablar de él.{1B01}{1B00}
+258|En el piso superior del Colmillo del Dragón,{1B01}una barrera protege el mundo de la oscuridad.{1B01}{1B04}Dicen que los Dioses la crearon{1B0D}con los Seis Anillos.{1B01}{1B04}Los Seis Anillos son:{1B01}el Anillo de la Vida de Ildorah,{1B01}el Anillo del Cambio de Ashtare,{1B01}{1B04}el Anillo de la Destrucción de Rosela,{1B01}el Anillo del Espacio de Void,{1B01}el Anillo del Tiempo de Naru,{1B01}{1B04}y el último,{1B0D}el Anillo de la Existencia de Dehain.{1B01}{1B04}Mientras nadie los toque,{1B0D}la barrera se mantendrá.{1B01}{1B00}
+259|Pero cinco hechiceras con poderes{1B0D}oscuros aparecieron de la nada,{1B0D}decididas a destruir la barrera.{1B01}{1B04}Y no solo eso. Las Hechiceras Oscuras{1B0D}no solo borraron la barrera, sino que{1B0D}intentaron destruir los Anillos.{1B01}{1B04}Pero sus planes no{1B0D}salieron como esperaban.{1B01}{1B04}El Anillo de la Existencia rechazó{1B0D}su poder, y los demás anillos{1B0D}se ocultaron en algún lugar del mundo. {1B01}{1B00}
+260|¿Puedo quedármelo?{1B00}Sí{1B00}No{1B00}
+261|{1B0E}{B|Ya puedes elegir el Icono de Cara}{1B0D}{B|que prefieras.}{1B0F}{1B01}{1B00}
+262|¿¡No me lo vais a dar!?{1B01}¿Solo vinisteis a presumir?{1B01}¡Pues me da igual!!{1B01}{1B00}
+263|¿Realizar la Ceremonia del Renacer?{1B00}
+264|¿Vais a realizar la Ceremonia del Renacer?{1B00}
+265|¿Pagarle?{1B00}
+266|Este ritual no ha traído{1B0D}luz al viaje de todos.{1B01}{1B00}
+267|Uhh......{1B01}cuesta decíroslo,{1B0D}pero vuestra ofrenda es escasa.{1B01}{1B00}
+268|Oh. Ya veo. Bien.{1B01}No tenía muchas ganas.{1B01}{1B04}Ojalá Ildorah nos bendiga a todos.{1B01}{1B00}
+269|Entonces no se puede realizar el ritual...{1B01}{1B00}
+270|¡obtenido!{1B01}{1B00}
+271|Buen chico.{1B01}Veamos... ¿Dejo vivir a unos necios?{1B01}{1B00}
+272|Qué decepción.{1B01}¡Me obligáis a hacer ESTO!{1B01}{1B00}
+273|La mujer se desvanece en la oscuridad.{1B01}{1B00}
+274|La joven se desvanece en la oscuridad.{1B01}{1B00}
+275|¡Gracias!{1B01}¡Y ahora también tomaré vuestras vidas!{1B01}...¡Zoquetes!!{1B01}{1B00}
+276|¿Qué...?{1B01}¡Entregádmelo ahora mismo, tontos!!{1B01}{1B00}
+277|Mokare se desvaneció en la oscuridad.{1B01}{1B00}
+278|Sephrina se desvaneció en la oscuridad.{1B01}{1B00}
+279|?{1B00}Sí{1B00}No{1B00}Anillo de la Creación{1B00}Anillo del Cambio{1B00}Anillo de la Destrucción{1B00}Anillo del Espacio{1B00}Anillo del Tiempo{1B00}
+280|escuchó vuestras plegarias.{1B01}{1B00}
+281|Elevasteis una plegaria a Ildorah la Creadora.{1B01}{1B00}
+282|Así que os vais.{1B0D}No os detendré. Buen viaje.{1B01}{1B00}

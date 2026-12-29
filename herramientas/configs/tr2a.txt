@@ -1,0 +1,82 @@
+0|La gran sombra se desvanece.{1B0D}Algo ha quedado atrás.{1B01}{1B00}
+1|Fendel{1B00}
+2|Está apagado.{1B01}{1B00}
+3|Está encendido.{1B01}{1B00}
+4|)Sí{1B00}No{1B00}
+5|)Un enemigo amistoso. ¿Luchar?{1B00}Sí{1B00}No{1B00}
+6|Objeto obtenido.{1B0D}¡Has descubierto algo!{1B01}{1B00}
+7|"Tesoro"{1B0D}Hueso Podrido de Condar hallado.{1B01}{1B00}
+8|"Tesoro"{1B0D}Tentáculo Mortal de Zoa hallado.{1B01}{1B00}
+9|"Tesoro"{1B0D}Cuerno de Zephkaka hallado.{1B01}{1B00}
+10|"Tesoro"{1B0D}Cristal Verdad de Ira hallado.{1B01}{1B00}
+11|"Tesoro"{1B0D}Hacha de Darshe Martin hallada.{1B01}{1B00}
+12|"Tesoro"{1B0D}Escamas de Hilda halladas.{1B01}{1B00}
+13|"Tesoro"{1B0D}Pudín Nopplin hallado.{1B01}{1B00}
+14|"Tesoro"{1B0D}Espada de Valkyrios hallada.{1B01}{1B00}
+15|Sigamos. ¡Tirad los dados!{1B01}{1B00}
+16|¿Huis, cobardes?!{1B01}{1B00}
+17|¡Nunca nos rendiremos, pase lo que pase!{1B01}Buen sistema. Gana quien{1B0D}quede en pie al final.{1B01}{1B04}¡Tengo una espada con vuestros nombres!{1B01}{1B04}¡La próxima vez seremos{1B0D}aún más fuertes!{1B01}Nos volveremos a ver...{1B01}{1B00}
+18|Se fueron.{1B01}{1B00}
+19|Hemos...perdido.{1B01}¡Pero parece que tenéis prisa!{1B01}¿Os asusta nuestro potencial?{1B01}{1B04}¡Y con razón!{1B01}Un poco más y{1B0D}tendremos vuestros cuellos...!{1B01}{1B04}¡Os atraparemos! Ya veréis...{1B01}{1B00}
+20|{1B0D}decapitado.{1B01}{1B00}
+21|Sí{1B00}No{1B00}
+22|¿Voltearlo?{1B00}
+23|Ya veo. Está bien.{1B01}{1B00}
+24|Hola, estaréis cansados.{1B01}¿Qué tal? ¿Habéis encontrado algo?{1B01}{1B00}
+25|Ya veo...{1B01}{1B00}
+26|Faltan GP.{1B01}{1B00}
+27|{1B0E}{B|}{1B0D}{B|Se abre para admitirte.}{1B0D}{B|}{1B0F}{1B01}{1B00}
+28|{1B0E}{B|}{1B0D}{B|Te niego la entrada.}{1B0D}{B|}{1B0F}{1B01}{1B00}
+29|Esta casilla es...{1B01}{1B04}{1B0E}Esta casilla es...{1B0F}¡una trampa!{1B01}¡Adiós, pardillos!!{1B01}{1B00}
+30|Esta casilla es...{1B01}{1B04}{1B0E}Esta casilla es...{1B0F}¡vuelta al inicio!{1B01}{1B04}¡De todas las casillas,{1B0D}tenías que elegir esta!{1B01}¡Ja ja ja!!{1B01}{1B00}
+31|Esta casilla es...{1B01}{1B04}{1B0E}Esta casilla es...{1B0F}¡la traición final!{1B01}{1B04}Tirad el dado.{1B01}¡Si sale impar, a la sala siguiente!{1B01}¡Si sale par, OS MATO!{1B01}{1B00}
+32|¡Tsk! ¡Qué suerte tenéis!{1B01}¡Eso es todo!!{1B01}{1B00}
+33|{1B0D}recupera PV.{1B01}{1B00}
+34|{1B0D}recibe daño.{1B01}{1B00}
+35|{1B0D}se envenena.{1B01}{1B00}
+36|{1B0D}recupera todos los PV.{1B01}{1B00}
+37|Aquí no hay nadie.{1B01}{1B00}
+38|No caben más PNJ en el grupo.{1B01}{1B04}Termina antes otros eventos de PNJ{1B0D}y abre la ventana de monstruos.{1B01}{1B00}
+39|Ves un montón de basura.{1B01}Ahora no necesitas nada de aquí.{1B01}{1B00}
+40|Una luz brillante envuelve vuestros{1B0D}cuerpos y os lleva a un lugar ignoto.{1B01}{1B00}
+41|¿Registrarlo?{1B00}
+42|TIMER-000{1B00}
+43|TIMER-001{1B00}
+44|TIMER-003{1B00}
+45|¿Tocarlo?{1B00}
+46|Es uno de los interruptores del reactor mágico.{1B01}Voy a ver cuál es.{1B01}{1B00}
+47|Apareció una sombra divina.{1B00}
+48|No apareció ninguna sombra divina.{1B00}
+49|Escóndete antes de que se vaya.{1B00}
+50|Contenéis el aliento y esperáis{1B0D}a que pase el peligro.{1B01}{1B04}La sombra se desvanece{1B0D}tan de repente como apareció.{1B01}{1B00}
+51|¡Puaj! ¡No se pueden comer, son muy agrias!{1B01}{1B00}
+52|Ahora no hay nadie.{1B01}{1B00}
+53|¡Has resbalado!{1B01}{1B00}
+54|Hay señales de que alguien estuvo aquí.{1B01}{1B00}
+55|Tarkus se une al grupo.{1B01}{1B00}
+56|¡Eh! ¡No me dejéis aquí!!{1B01}{1B00}
+57|Os marcháis a toda prisa, con un{1B0D}mal sabor de boca.{1B01}{1B00}
+58|Abandonáis la zona.{1B01}{1B00}
+59|Habéis expulsado a los Carbunclos.{1B01}{1B00}
+60|¡Gyuu!{1B01}{1B00}
+61|Hay algo escrito en la puerta.{1B01}{1B04}{1B0E}{B|La Noble Puerta del Tiempo}{1B0F}{1B01}{1B0E}{B|El futuro llegará a las 2 en punto.}{1B0F}{1B01}{1B0E}{B|La Puerta del Tiempo...}{1B0F}{1B01}{1B00}
+62|¿Cogerlo?{1B00}
+63|No ves nada de interés.{1B01}{1B00}
+64|Habéis vencido a quien estaba aquí.{1B01}{1B00}
+65|Habéis hecho retroceder la luz extraña.{1B01}{1B00}
+66|¿Queréis oír más?{1B00}
+67|Entiendo. Ojalá tengáis{1B0D}otra ocasión de escucharlo.{1B01}{1B00}
+68|¿¡No es para mí!?{1B01}¡Vaya, me equivoqué otra vez!{1B0D}Perdón. No debí preguntar...{1B01}{1B00}
+69|Es como si insinuaran{1B0D}vuestro futuro...{1B01}{1B00}
+70|El Ogro se fue.{1B01}{1B00}
+71|¡T...tacaño...MALDITO!!!{1B01}¡No eres más que un viejo AVARO!!!{1B01}{1B00}
+72|Ya veo. Qué lástima...{1B01}{1B00}
+73|La elfa se marchó.{1B01}{1B00}
+74|¿Queréis rebuscar en la basura?{1B00}
+75|¡Cavad cuanto queráis!{1B01}¡Hasta quedar satisfechos!!{1B01}{1B00}
+76|¿Seguís buscando?{1B00}
+77|¡Eh, no tenéis dinero!{1B0D}¿¡Qué pretendéis!?{1B01}{1B00}
+78|¡Sin dinero no hay basura!{1B01}¡Largo!{1B01}{1B00}
+79|Aquí florecen flores preciosas.{1B01}{1B00}
+80|Con un mal presentimiento,{1B0D}os marcháis.{1B01}{1B00}
+81|Hay un nido de Carbunclos.{1B01}{1B00}
