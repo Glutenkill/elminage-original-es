@@ -30,7 +30,7 @@ Necesitas tu propia copia legal del juego (ISO de `NPEH00155`, 387 514 368 bytes
 - Alguna ayuda suelta puede seguir en inglés (p. ej. «Select a character to check.» en la posada).
 - Las abreviaturas verticales de la pantalla de estado son provisionales.
 
-Consulta [CAMBIOS.md](CAMBIOS.md) y la documentación técnica en [`docs/`](docs). Las herramientas usadas están en [`herramientas/`](herramientas).
+Consulta [CAMBIOS.md](CAMBIOS.md), la [lista de abreviaturas](docs/ABREVIATURAS.md) y la documentación técnica en [`docs/`](docs). Las herramientas usadas están en [`herramientas/`](herramientas).
 Si encuentras texto sin traducir o cortado, abre un *issue* con una captura.
 
 ## Créditos
